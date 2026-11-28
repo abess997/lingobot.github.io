@@ -1,0 +1,6 @@
+preview/
+verify/
+render.log
+video_silent.mp4
+audio/*.wav
+audio/spec_mix.png

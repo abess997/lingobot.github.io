@@ -1,0 +1,40 @@
+{
+  "slug": "github-top9-cards",
+  "file": "github-top9-cards.mp4",
+  "source": "",
+  "analyzed_at": "2026-11-28",
+  "scene_threshold": 0.3,
+  "meta": {
+    "duration": 52.201,
+    "width": 720,
+    "height": 1280,
+    "aspect": "9:16",
+    "orientation": "vertical",
+    "fps": 30.0,
+    "video_codec": "h264",
+    "has_audio": true,
+    "bitrate_kbps": 489
+  },
+  "pacing": {
+    "shot_count": 1,
+    "cuts_per_minute": 0.0,
+    "avg_shot_sec": 52.2,
+    "median_shot_sec": 52.2,
+    "shortest_shot_sec": 52.2,
+    "longest_shot_sec": 52.2,
+    "first_cut_sec": null,
+    "label": "هادئ / لقطة طويلة (أكثر من 4 ثواني)"
+  },
+  "audio": {
+    "integrated_lufs": -14.1,
+    "lra_lu": 2.5
+  },
+  "cuts": [],
+  "shots": [
+    {
+      "start": 0.0,
+      "end": 52.201,
+      "length": 52.201
+    }
+  ]
+}

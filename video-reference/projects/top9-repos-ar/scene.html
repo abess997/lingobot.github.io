@@ -1,0 +1,594 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>top9-repos-ar</title>
+<style>
+@font-face{font-family:Plex;src:url(fonts/ibm-plex-sans-arabic-arabic-300-normal.woff2);font-weight:300}
+@font-face{font-family:Plex;src:url(fonts/ibm-plex-sans-arabic-arabic-400-normal.woff2);font-weight:400}
+@font-face{font-family:Plex;src:url(fonts/ibm-plex-sans-arabic-arabic-500-normal.woff2);font-weight:500}
+@font-face{font-family:Plex;src:url(fonts/ibm-plex-sans-arabic-arabic-600-normal.woff2);font-weight:600}
+@font-face{font-family:Plex;src:url(fonts/ibm-plex-sans-arabic-arabic-700-normal.woff2);font-weight:700}
+@font-face{font-family:Inter;src:url(fonts/inter-latin-300-normal.woff2);font-weight:300}
+@font-face{font-family:Inter;src:url(fonts/inter-latin-400-normal.woff2);font-weight:400}
+@font-face{font-family:Inter;src:url(fonts/inter-latin-500-normal.woff2);font-weight:500}
+@font-face{font-family:Inter;src:url(fonts/inter-latin-600-normal.woff2);font-weight:600}
+@font-face{font-family:Inter;src:url(fonts/inter-latin-700-normal.woff2);font-weight:700}
+@font-face{font-family:Inter;src:url(fonts/inter-latin-800-normal.woff2);font-weight:800}
+@font-face{font-family:Mono;src:url(fonts/jetbrains-mono-latin-400-normal.woff2);font-weight:400}
+:root{--g1:#0c5a43;--g2:#16936a;--g3:#3fd39b;--ink:#0d1210;--mut:#7c8682;--line:#e7ebe9}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#f6f7f6}
+body{font-family:Inter,Plex,sans-serif;color:var(--ink);-webkit-font-smoothing:antialiased}
+#stage{position:absolute;inset:0;width:1080px;height:1920px;overflow:hidden;background:#f6f7f6}
+.abs{position:absolute}
+.grid{position:absolute;inset:0;background-image:linear-gradient(rgba(0,0,0,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(0,0,0,.035) 1px,transparent 1px);background-size:54px 54px}
+.blob{position:absolute;border-radius:50%;background:radial-gradient(closest-side,rgba(64,206,146,.20),rgba(64,206,146,0));}
+#brand{top:92px;left:0;right:0;display:flex;justify-content:center;align-items:center;gap:14px;font-size:31px;font-weight:600;direction:ltr}
+#brand .tag{color:var(--g2);font-weight:500}
+.logo{width:44px;height:44px;border-radius:50%;background:#fff;box-shadow:0 2px 8px rgba(0,0,0,.08);display:flex;align-items:center;justify-content:center}
+#footer{top:1545px;left:0;right:0;display:flex;justify-content:center;gap:44px;font-size:27px;font-weight:500;direction:ltr;color:#1b2220}
+#footer span{display:flex;align-items:center;gap:10px}
+#dots{top:184px;left:0;right:0;height:40px;display:flex;justify-content:center;gap:12px;direction:rtl}
+.dot{height:36px;min-width:36px;border-radius:18px;font:600 18px Inter;display:flex;align-items:center;justify-content:center;color:#9aa4a0;background:#edf0ee}
+.card{position:absolute;left:72px;top:296px;width:936px;height:832px;background:#fff;border-radius:44px;
+  box-shadow:0 40px 80px -20px rgba(20,60,45,.18),0 8px 24px rgba(20,60,45,.06),inset 0 0 0 1px rgba(0,0,0,.035);overflow:hidden}
+.hdr{position:absolute;top:40px;right:40px;left:40px;height:110px;display:flex;align-items:center;gap:26px}
+.tile{width:108px;height:108px;border-radius:28px;display:flex;align-items:center;justify-content:center;flex:none;box-shadow:0 6px 16px rgba(0,0,0,.10),inset 0 0 0 1px rgba(0,0,0,.05)}
+.name{font:700 52px Inter,Plex;letter-spacing:-.5px;direction:ltr;text-align:right}
+.repo{font:400 24px Mono;color:#8b9490;direction:ltr;text-align:right;margin-top:4px}
+.badge{position:absolute;left:40px;top:44px;height:58px;padding:0 20px;border-radius:29px;font:700 32px Inter;color:#fff;display:flex;align-items:center;
+  background:linear-gradient(135deg,#14805d,#3fd39b);box-shadow:0 6px 18px rgba(22,147,106,.35),inset 0 1px 0 rgba(255,255,255,.35);direction:ltr}
+.big{position:absolute;top:178px;right:40px;font:300 150px Inter;letter-spacing:-6px;direction:ltr;line-height:1}
+.big .k{font-size:104px;letter-spacing:-2px;margin-left:4px}
+.big .plus{color:var(--g2)}
+.sub{position:absolute;top:345px;right:44px;font:500 27px Inter,Plex;color:#7e8884;display:flex;align-items:center;gap:10px}
+.spark{position:absolute;top:222px;left:40px;width:300px;height:118px;display:flex;align-items:flex-end;gap:9px;direction:ltr}
+.spark i{display:block;width:21px;border-radius:11px;background:linear-gradient(to top,#0c5a43,#2fbf86 70%,#7ff0c1)}
+.pill{display:inline-flex;align-items:center;gap:10px;height:56px;padding:0 24px;border-radius:28px;background:#fff;font:500 27px Inter,Plex;
+  box-shadow:0 4px 14px rgba(0,0,0,.07),inset 0 0 0 1px rgba(0,0,0,.05);white-space:nowrap}
+.node{position:absolute;display:flex;flex-direction:column;align-items:center;gap:8px;font:500 21px Inter,Plex;color:#6d7773}
+.node .tile{width:78px;height:78px;border-radius:22px;background:#fff}
+svg{overflow:visible}
+#cap{position:absolute;top:1180px;left:70px;right:70px;height:240px;display:flex;align-items:flex-start;justify-content:center}
+.cg{position:absolute;top:0;left:0;right:0;text-align:center;font:700 70px Inter,Plex;line-height:1.38;color:#0b0f0d;direction:rtl}
+.cg .w{display:inline-block;white-space:nowrap}
+.cg .lat{font-family:Inter;font-weight:700;font-size:66px}
+.hl{position:relative;color:#fff;padding:0 18px;border-radius:12px;background:linear-gradient(135deg,#0f6b4f,#22b07e 60%,#43d6a0);
+  box-shadow:0 10px 26px rgba(22,147,106,.35),inset 0 1px 0 rgba(255,255,255,.35)}
+.hl:before,.hl:after{content:"";position:absolute;width:16px;height:16px;border:4px solid #0a3d2e}
+.hl:before{top:-5px;right:-5px;border-left:0;border-bottom:0;border-radius:0 8px 0 0}
+.hl:after{bottom:-5px;left:-5px;border-right:0;border-top:0;border-radius:0 0 0 8px}
+.code{position:absolute;left:44px;right:44px;top:420px;height:350px;border-radius:26px;background:#141917;box-shadow:0 20px 40px rgba(0,0,0,.25);overflow:hidden;direction:ltr}
+.code .bar{height:54px;display:flex;align-items:center;gap:10px;padding:0 22px;font:400 20px Mono;color:#7d8a85}
+.code .bar b{width:14px;height:14px;border-radius:50%}
+.ln{position:absolute;left:30px;height:12px;border-radius:6px}
+.chip{position:absolute;display:flex;align-items:center;gap:8px;font:500 20px Inter,Plex;color:#d6e2dd}
+.ck{width:28px;height:28px;border-radius:50%;background:#2fbf86;display:inline-flex;align-items:center;justify-content:center}
+.site{position:absolute;left:150px;width:636px;top:420px;height:330px;border-radius:24px;overflow:hidden;box-shadow:0 18px 40px rgba(80,40,160,.22)}
+.mono{font-family:Mono}
+.win{position:absolute;background:#fff;border-radius:22px;box-shadow:0 18px 44px rgba(0,0,0,.14),inset 0 0 0 1px rgba(0,0,0,.05);overflow:hidden}
+.cursor{position:absolute;width:40px;height:48px}
+</style>
+</head>
+<body>
+<div id="stage"></div>
+<script>
+// ======== إعدادات العلامة (غيّرها لاسمك) ========
+const BRAND = { name: "lingobot", tag: "/tech", insta: "lingobot.ai", yt: "lingobot", site: "/lingobot.com", dmLine: "AI وأدوات وتقنية بشكل بسيط" };
+// ======== البيانات (من المقطع المرجعي — تحقق منها قبل النشر) ========
+const REPOS = [
+  { n:"T3 Code", repo:"pingdotgg/t3code", v:49.3, icon:"t3" },
+  { n:"dsh free model", repo:"Ebony-Vinyl/dsh-our-free-model", v:47.6, icon:"dsh" },
+  { n:"Security Audit", repo:"cloudflare/security-audit-skill", v:32.7, icon:"shield" },
+  { n:"Impeccable", repo:"pbakaus/impeccable", v:30.2, icon:"imp" },
+  { n:"Hallmark", repo:"Nutlope/hallmark", v:28.3, icon:"hall" },
+  { n:"Sherlock", repo:"sherlock-project/sherlock", v:22.9, icon:"sher" },
+  { n:"OpenMausBot", repo:"milind-soni/OpenMausBot", v:22.4, icon:"bot" },
+  { n:"Magpie", repo:"yetone/magpie", v:20.6, icon:"mag" },
+  { n:"VIctory", repo:"Marvisak/VIctory", v:12.7, icon:"vi" },
+];
+</script>
+<script src="timeline.js"></script>
+<script>
+const TL = window.TIMELINE, K = TL.keys, DUR = TL.duration + 0.6;
+const $ = (h) => { const t = document.createElement('template'); t.innerHTML = h.trim(); return t.content.firstChild; };
+const stage = document.getElementById('stage');
+const add = (h, parent = stage) => parent.appendChild($(h));
+// ---------- easing ----------
+const cl = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x));
+const P = (t, a, d) => cl((t - a) / d);
+const eo = x => 1 - Math.pow(1 - x, 3);
+const eio = x => x < .5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2;
+const eb = (x, s = 1.7) => { const c = s + 1; return 1 + c * Math.pow(x - 1, 3) + s * Math.pow(x - 1, 2); };
+const spr = x => x <= 0 ? 0 : x >= 1 ? 1 : 1 - Math.exp(-6 * x) * Math.cos(9 * x);
+const lerp = (a, b, x) => a + (b - a) * x;
+function S(el, o) { const s = el.style;
+  if ('o' in o) s.opacity = o.o;
+  let tr = '';
+  if ('x' in o || 'y' in o) tr += `translate(${o.x || 0}px,${o.y || 0}px) `;
+  if ('s' in o) tr += `scale(${o.s}) `;
+  if ('r' in o) tr += `rotate(${o.r}deg) `;
+  if (tr) s.transform = tr;
+  if ('b' in o) s.filter = o.b > 0.05 ? `blur(${o.b}px)` : 'none';
+  if ('vis' in o) s.visibility = o.vis ? 'visible' : 'hidden';
+}
+// "pop in" helper: returns o/s/b for an element appearing at a
+function popIn(t, a, d = .45, from = .6) { const x = P(t, a, d); return { o: cl(x * 2.2), s: lerp(from, 1, eb(x)), b: (1 - eo(x)) * 10 }; }
+function fadeIn(t, a, d = .4, dy = 20) { const x = eo(P(t, a, d)); return { o: x, y: (1 - x) * dy, b: (1 - x) * 10 }; }
+const SFX = []; const cue = (name, t, gain = 1) => SFX.push({ name, t: +t.toFixed(3), gain });
+
+// ---------- icons (أشكال عامة — بدون شعارات حقيقية) ----------
+const SV = {
+  star: `<svg width="26" height="26" viewBox="0 0 24 24"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z" fill="#f2b33d"/></svg>`,
+  check: `<svg width="16" height="16" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" stroke="#fff" stroke-width="3.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>`,
+  gh: `<svg width="30" height="30" viewBox="0 0 24 24"><path fill="#111" d="M12 .5a11.5 11.5 0 00-3.6 22.4c.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.8-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 015.8 0c2.2-1.5 3.2-1.2 3.2-1.2.6 1.6.2 2.8.1 3.1.8.8 1.2 1.9 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A11.5 11.5 0 0012 .5z"/></svg>`,
+  flame: `<svg width="22" height="22" viewBox="0 0 24 24"><path d="M12 2c1 4 5 5.5 5 11a5 5 0 01-10 0c0-2.5 1.2-4 2.2-5 .2 1.8 1 2.8 2 3.2C10.8 8 11.5 5 12 2z" fill="#f2683d"/></svg>`,
+  laptop: `<svg width="40" height="40" viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="10.5" rx="1.6" fill="#3a8f72"/><rect x="5.4" y="6.4" width="13.2" height="7.7" rx=".8" fill="#bff0dc"/><path d="M2 17.5h20l-1.2 1.8H3.2z" fill="#6b7a75"/></svg>`,
+  phone: `<svg width="40" height="40" viewBox="0 0 24 24"><rect x="7" y="2.5" width="10" height="19" rx="2.4" fill="#3a8f72"/><rect x="8.3" y="4.5" width="7.4" height="14" rx="1" fill="#bff0dc"/></svg>`,
+  lock: `<svg width="20" height="20" viewBox="0 0 24 24"><rect x="5" y="10.5" width="14" height="10" rx="2.2" fill="#55605c"/><path d="M8 10.5V8a4 4 0 018 0v2.5" stroke="#55605c" stroke-width="2.4" fill="none"/></svg>`,
+  send: `<svg width="30" height="30" viewBox="0 0 24 24"><path d="M3 11.5L21 4l-7.5 17-2.2-7.3z" fill="#fff"/></svg>`,
+  cursor: `<svg width="40" height="48" viewBox="0 0 20 24"><path d="M2 1.5l15 11.5-6.6.9 3.6 7.4-3 1.4-3.6-7.5L2 20z" fill="#111" stroke="#fff" stroke-width="1.4" stroke-linejoin="round"/></svg>`,
+  search: `<svg width="26" height="26" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5" stroke="#16936a" stroke-width="2.6" fill="none"/><path d="M15.5 15.5L21 21" stroke="#16936a" stroke-width="2.8" stroke-linecap="round"/></svg>`,
+};
+function icon(kind, size = 108) {
+  const r = Math.round(size * .26), f = Math.round(size * .42);
+  const base = `width:${size}px;height:${size}px;border-radius:${r}px;`;
+  switch (kind) {
+    case 't3': return `<div class="tile" style="${base}background:#0d0f0e;color:#fff;font:800 ${f}px Inter;letter-spacing:-1px">T3</div>`;
+    case 'dsh': return `<div class="tile" style="${base}background:linear-gradient(140deg,#5b6cf0,#2a2f8f);color:#fff;font:700 ${f}px Inter">d</div>`;
+    case 'shield': return `<div class="tile" style="${base}background:#fff"><svg width="${size*.56}" height="${size*.56}" viewBox="0 0 24 24"><path d="M12 2l8 3v6.5c0 5-3.4 9-8 10.5C7.4 20.5 4 16.5 4 11.5V5z" fill="#f38020"/><path d="M8.2 12.2l2.6 2.6 5-5.2" stroke="#fff" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div>`;
+    case 'imp': return `<div class="tile" style="${base}background:#111;color:#fff;font:800 ${f}px Inter">Im</div>`;
+    case 'hall': return `<div class="tile" style="${base}background:#fff;color:#c2410c;font:600 ${f*1.1}px Georgia,serif;font-style:italic">H</div>`;
+    case 'sher': return `<div class="tile" style="${base}background:#fff"><svg width="${size*.56}" height="${size*.56}" viewBox="0 0 24 24"><circle cx="10" cy="10" r="6" stroke="#2b2f2d" stroke-width="2.6" fill="#e8f6ef"/><path d="M14.5 14.5L20.5 20.5" stroke="#2b2f2d" stroke-width="3" stroke-linecap="round"/></svg></div>`;
+    case 'bot': return `<div class="tile" style="${base}background:linear-gradient(150deg,#20c37f,#0b7a50)"><svg width="${size*.6}" height="${size*.6}" viewBox="0 0 24 24"><rect x="4" y="7" width="16" height="12" rx="4" fill="#0b2a1e"/><circle cx="9.3" cy="13" r="1.8" fill="#7ff0c1"/><circle cx="14.7" cy="13" r="1.8" fill="#7ff0c1"/><path d="M12 3.5v3.5" stroke="#0b2a1e" stroke-width="2"/><circle cx="12" cy="3" r="1.4" fill="#0b2a1e"/></svg></div>`;
+    case 'mag': return `<div class="tile" style="${base}background:#fff;color:#111;font:800 ${f}px Inter">M</div>`;
+    case 'vi': return `<div class="tile" style="${base}background:linear-gradient(150deg,#ff6fb5,#8b3dff 60%,#3d2bff);color:#fff;font:800 ${f*1.05}px Inter;letter-spacing:-2px">VI</div>`;
+    case 'q': return `<div class="tile" style="${base}background:linear-gradient(150deg,#1fb07c,#0b5e45);color:#fff;font:800 ${f*1.3}px Inter">?</div>`;
+    case 'star': return `<div class="tile" style="${base}background:#f6c431;color:#111;font:800 ${f*1.2}px Inter">★</div>`;
+    case 'claude': return `<div class="tile" style="${base}background:#fff"><svg width="${size*.5}" height="${size*.5}" viewBox="0 0 24 24"><g stroke="#d97757" stroke-width="2.6" stroke-linecap="round"><path d="M12 3v18M3 12h18M5.6 5.6l12.8 12.8M18.4 5.6L5.6 18.4"/></g></svg></div>`;
+    case 'codex': return `<div class="tile" style="${base}background:#fff"><svg width="${size*.5}" height="${size*.5}" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="#6c7cff"/><path d="M8 10l2.5 2L8 14M13 15h3.5" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round"/></svg></div>`;
+    case 'deepseek': return `<div class="tile" style="${base}background:#fff"><svg width="${size*.55}" height="${size*.55}" viewBox="0 0 24 24"><path d="M3 13c3-6 9-8 15-5 1.5.8 2.6 2 3 3.5-1.8-.6-3-.3-4 .5 1 2.8-1 6.5-6 6.5-4.2 0-6.8-2.4-8-5.5z" fill="#4d6bfe"/><circle cx="15.5" cy="11" r="1" fill="#fff"/></svg></div>`;
+    case 'kimi': return `<div class="tile" style="${base}background:#fff;color:#111;font:800 ${f}px Inter">K</div>`;
+    case 'laptop': return `<div class="tile" style="${base}background:#fff">${SV.laptop}</div>`;
+    case 'phone': return `<div class="tile" style="${base}background:#fff">${SV.phone}</div>`;
+  }
+}
+// ---------- background ----------
+add(`<div class="grid"></div>`);
+const blobs = [[-260, 380, 1100], [520, 900, 1000], [-200, 1250, 900], [600, -200, 800]].map(([x, y, s]) => {
+  const b = add(`<div class="blob" style="width:${s}px;height:${s}px;left:${x}px;top:${y}px"></div>`); return { b, x, y }; });
+const brand = add(`<div class="abs" id="brand"><div class="logo"><svg width="28" height="20" viewBox="0 0 28 20"><path d="M2 14C8 4 18 2 26 6c-6-.5-11 2-15 9z" fill="#16936a"/><path d="M4 17c6-3 12-4 20-2" stroke="#0c5a43" stroke-width="2.4" fill="none" stroke-linecap="round"/></svg></div><span>${BRAND.name}</span><span class="tag">${BRAND.tag}</span></div>`);
+add(`<div class="abs" id="footer">
+  <span><svg width="28" height="28" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5" stroke="#1b2220" stroke-width="2" fill="none"/><circle cx="12" cy="12" r="4" stroke="#1b2220" stroke-width="2" fill="none"/><circle cx="17.3" cy="6.7" r="1.2" fill="#1b2220"/></svg>${BRAND.insta}</span>
+  <span><svg width="34" height="24" viewBox="0 0 34 24"><rect width="34" height="24" rx="6" fill="#ff0033"/><path d="M13.5 7l8 5-8 5z" fill="#fff"/></svg>${BRAND.yt}</span>
+  <span>${BRAND.site}</span></div>`);
+
+// ---------- dots ----------
+const dotsWrap = add(`<div class="abs" id="dots"></div>`);
+const dots = [...Array(9)].map((_, i) => add(`<div class="dot">${i + 1}</div>`, dotsWrap));
+
+// ---------- intro chart ----------
+const intro = add(`<div class="abs" style="left:0;top:0;width:1080px;height:1150px"></div>`);
+const introPill = add(`<div class="pill abs" style="top:226px;left:50%;transform:translateX(-50%)">${SV.gh}<span>النجوم اللي جمعوها، آخر ٣٠ يوم</span></div>`, intro);
+const bars = REPOS.map((r, i) => {
+  const W = 78, gap = 25, x = 1080 - 70 - W - i * (W + gap); // RTL: الأول يمين
+  const h = 600 * r.v / 49.3;
+  const g = add(`<div class="abs" style="left:${x}px;top:0;width:${W}px;height:1020px">
+     <div class="lab abs" style="left:-20px;right:-20px;text-align:center;font:700 26px Inter;color:${i ? '#1b2220' : '#16936a'};direction:ltr">${r.v}K</div>
+     <div class="ic abs" style="left:${(W - 72) / 2}px">${icon(r.icon, 72)}</div>
+     <div class="bar abs" style="left:0;bottom:0;width:${W}px;border-radius:${W / 2}px ${W / 2}px 10px 10px;
+        background:linear-gradient(90deg,#0a4a37,#1a9a6c 35%,#5be3ad 55%,#14805d 80%,#0a4a37);box-shadow:0 0 0 6px rgba(63,211,155,.10),0 10px 30px rgba(22,147,106,.25);overflow:hidden">
+        <div style="position:absolute;left:22%;width:14%;top:14px;bottom:20px;border-radius:8px;background:linear-gradient(rgba(255,255,255,.55),rgba(255,255,255,0))"></div>
+        <div style="position:absolute;inset:0;background:linear-gradient(to top,rgba(5,40,30,.55),rgba(0,0,0,0) 45%)"></div></div></div>`, intro);
+  return { g, h, bar: g.querySelector('.bar'), lab: g.querySelector('.lab'), ic: g.querySelector('.ic') };
+});
+const baseline = add(`<div class="abs" style="left:60px;right:60px;top:1020px;height:2px;background:rgba(0,0,0,.08)"></div>`, intro);
+const sticker = add(`<div class="abs" style="left:290px;top:560px;width:500px;text-align:center"><span class="hl" style="display:inline-block;font:700 92px Inter,Plex;padding:6px 34px;border-radius:20px">كلها ببلاش</span></div>`, intro);
+
+// ---------- card factory ----------
+function makeCard(i, extra = '') {
+  const r = REPOS[i];
+  const c = add(`<div class="card">
+    <div class="hdr">${icon(r.icon)}<div><div class="name">${r.n}</div><div class="repo">${r.repo}</div></div></div>
+    <div class="badge">#${i + 1}</div>
+    <div class="big"><span class="plus">+</span><span class="num">0</span><span class="k">K</span></div>
+    <div class="sub">${SV.star}<span>نجوم GitHub هذا الشهر</span></div>
+    <div class="spark">${[...Array(10)].map(() => '<i></i>').join('')}</div>
+    ${extra}</div>`);
+  return { c, num: c.querySelector('.num'), spark: [...c.querySelectorAll('.spark i')], badge: c.querySelector('.badge'), hdr: c.querySelector('.hdr'), v: r.v };
+}
+const SPARK = [.22, .3, .26, .38, .44, .5, .62, .7, .84, 1];
+function drawStats(cd, t, t0) {
+  const x = eo(P(t, t0 + .1, .9));
+  cd.num.textContent = (cd.v * lerp(.86, 1, x)).toFixed(1);
+  cd.spark.forEach((b, k) => { const y = eb(P(t, t0 + .15 + k * .05, .45), 1.2); b.style.height = (118 * SPARK[k] * y) + 'px'; b.style.opacity = cl(y * 3); });
+  S(cd.badge, popIn(t, t0 + .25, .45, .4));
+}
+// card visibility & transition (دخول بتمويه + تكبير خفيف، خروج بتمويه)
+function cardIO(el, t, a, b) {
+  if (t < a - .01 || t > b + .4) { el.style.visibility = 'hidden'; return false; }
+  el.style.visibility = 'visible';
+  const i = eo(P(t, a, .45)), o = eio(P(t, b, .32));
+  S(el, { o: i * (1 - o), s: lerp(1.04, 1, i) * lerp(1, .965, o), y: (1 - i) * 24 - o * 10, b: (1 - i) * 16 + o * 14 });
+  return true;
+}
+const pathLen = (p) => p.getTotalLength();
+function drawLine(p, x) { const L = p._L || (p._L = p.getTotalLength()); p.style.strokeDasharray = L; p.style.strokeDashoffset = L * (1 - x); }
+
+// ===== Card 1: T3 Code — ربط الأدوات =====
+const c1 = makeCard(0, `
+  <svg class="abs" style="left:0;top:0" width="936" height="832"><g fill="none" stroke="#2fbf86" stroke-width="5" stroke-linecap="round">
+   <path id="l1" d="M468 610 C 380 610, 330 520, 230 520"/><path id="l2" d="M468 610 C 380 610, 330 700, 230 700"/>
+   <path id="l3" d="M468 610 C 556 610, 606 520, 706 520"/><path id="l4" d="M468 610 C 556 610, 606 700, 706 700"/></g></svg>
+  <div class="hub abs" style="left:398px;top:540px">${icon('t3', 140)}</div>
+  <div class="node n1" style="right:660px;top:478px">${icon('claude', 78)}<span>Claude Code</span></div>
+  <div class="node n2" style="right:660px;top:658px">${icon('codex', 78)}<span>Codex</span></div>
+  <div class="node n3" style="left:660px;top:478px">${icon('laptop', 78)}<span>كمبيوتر</span></div>
+  <div class="node n4" style="left:660px;top:658px">${icon('phone', 78)}<span>جوال</span></div>`);
+// (في RTL: right:660 = يسار البطاقة)
+c1.parts = { hub: c1.c.querySelector('.hub'), n: [1, 2, 3, 4].map(k => c1.c.querySelector('.n' + k)), l: [1, 2, 3, 4].map(k => c1.c.querySelector('#l' + k)) };
+c1.parts.n[0].style.right = 'auto'; c1.parts.n[0].style.left = '150px';
+c1.parts.n[1].style.right = 'auto'; c1.parts.n[1].style.left = '150px';
+c1.parts.n[2].style.left = 'auto'; c1.parts.n[2].style.left = '668px';
+c1.parts.n[3].style.left = 'auto'; c1.parts.n[3].style.left = '668px';
+function drawC1(t, a) {
+  drawStats(c1, t, a);
+  S(c1.parts.hub, popIn(t, a + .55, .5, .5));
+  const ks = [K.claude, K.codex, K.computer, K.phone];
+  ks.forEach((k, j) => { drawLine(c1.parts.l[j], eo(P(t, k - .1, .4))); S(c1.parts.n[j], popIn(t, k + .05, .4, .5)); });
+}
+
+// ===== Card 2: dsh free model — بلق إن → DeepSeek/Kimi =====
+const c2 = makeCard(1, `
+  <div class="pl abs" style="right:90px;top:520px;text-align:center">${icon('dsh', 120)}<div style="font:500 22px Inter,Plex;color:#6d7773;margin-top:8px">Plugin</div></div>
+  <svg class="abs" style="left:0;top:0" width="936" height="832"><path id="dl" d="M690 580 L 260 580" stroke="#2fbf86" stroke-width="5" stroke-dasharray="14 12" fill="none"/></svg>
+  <div class="node ds" style="left:330px;top:540px">${icon('deepseek', 80)}<span>DeepSeek</span></div>
+  <div class="node km" style="left:150px;top:540px">${icon('kimi', 80)}<span>Kimi</span></div>
+  <div class="fr abs" style="left:250px;top:440px"><span class="hl" style="display:inline-block;font:700 34px Inter,Plex;padding:4px 20px;border-radius:12px">ببلاش</span></div>
+  <div class="api abs" style="left:0;right:0;top:722px;text-align:center;font:500 26px Inter,Plex;color:#c2410c">
+     <span style="position:relative;display:inline-block">🔑︎ يحتاج API key<i class="strike" style="position:absolute;left:-6px;top:52%;height:3px;background:#d93025;width:0"></i></span></div>`);
+c2.parts = { pl: c2.c.querySelector('.pl'), dl: c2.c.querySelector('#dl'), ds: c2.c.querySelector('.ds'), km: c2.c.querySelector('.km'), fr: c2.c.querySelector('.fr'), api: c2.c.querySelector('.api'), strike: c2.c.querySelector('.strike') };
+c2.parts.api.querySelector('span').firstChild.textContent = 'يحتاج API key';
+function drawC2(t, a) {
+  drawStats(c2, t, a);
+  const p = c2.parts;
+  S(p.pl, popIn(t, a + .5, .45));
+  const L = eo(P(t, K.deepseek - .35, .9)); p.dl.style.clipPath = `inset(0 0 0 ${(1 - L) * 100}%)`;
+  S(p.ds, popIn(t, K.deepseek, .4)); S(p.km, popIn(t, K.kimi, .4));
+  S(p.fr, { ...popIn(t, K.free2 - .05, .45, .3), r: -6 });
+  S(p.api, fadeIn(t, K.noapi - .45, .35, 14));
+  p.strike.style.width = `calc(${eo(P(t, K.noapi + .05, .35)) * 100}% + 12px)`;
+}
+
+// ===== Card 3: Security audit — محرر كود + فحص =====
+const LNS = [[.5, .18], [.36, .2], [.62, .18], [.3, .18], [.54, .2], [.42, .18]];
+const c3 = makeCard(2, `<div class="code"><div class="bar"><b style="background:#ff5f57"></b><b style="background:#febc2e"></b><b style="background:#28c840"></b><span style="margin-left:14px">your-app / src</span></div>
+   ${LNS.map(([a, b], k) => `<div style="position:absolute;left:24px;top:${78 + k * 44}px;font:400 18px Mono;color:#4a5753">${k + 1}</div>
+     <div class="ln" style="left:62px;top:${80 + k * 44}px;width:${a * 560}px;background:${k % 2 ? '#2f9a6c' : '#4f78c4'}"></div>
+     <div class="ln" style="left:${74 + a * 560}px;top:${80 + k * 44}px;width:${b * 560}px;background:#8a7a2e"></div>`).join('')}
+   <div class="scan abs" style="left:0;right:0;height:90px;background:linear-gradient(rgba(63,211,155,0),rgba(63,211,155,.35),rgba(63,211,155,0))"></div>
+   <div class="chip f1" style="right:26px;top:110px">ثغرة <span class="ck">${SV.check}</span><span class="ck c2">${SV.check}</span></div>
+   <div class="chip f2" style="right:26px;top:198px">ثغرة <span class="ck">${SV.check}</span><span class="ck c2">${SV.check}</span></div>
+   <div class="chip f3" style="right:26px;top:286px">ثغرة <span class="ck">${SV.check}</span><span class="ck c2">${SV.check}</span></div></div>`);
+c3.parts = { code: c3.c.querySelector('.code'), scan: c3.c.querySelector('.scan'), f: [1, 2, 3].map(k => c3.c.querySelector('.f' + k)) };
+function drawC3(t, a) {
+  drawStats(c3, t, a);
+  const p = c3.parts;
+  S(p.code, fadeIn(t, a + .45, .5, 40));
+  const sx = P(t, K.scan - .1, 1.3); S(p.scan, { o: sx > 0 && sx < 1 ? 1 : 0, y: 40 + sx * 280 });
+  p.f.forEach((f, j) => { S(f, popIn(t, K.findings + j * .22, .4, .5));
+    const c2 = f.querySelector('.c2'); S(c2, popIn(t, K.twice + j * .12, .35, .2)); });
+}
+
+// ===== Card 4+5: Impeccable & Hallmark — موقع شكله AI → موقع مصمم =====
+const c45 = (() => {
+  const c = add(`<div class="card">
+    <div class="col a abs" style="right:40px;top:40px;width:420px">
+      <div style="display:flex;align-items:center;gap:18px">${icon('imp', 80)}<div><div style="font:700 38px Inter;direction:ltr;text-align:right">Impeccable</div><div class="mono" style="font-size:18px;color:#8b9490;direction:ltr;text-align:right">pbakaus/impeccable</div></div></div>
+      <div style="margin-top:34px;display:flex;align-items:center;gap:14px;direction:ltr;justify-content:flex-end"><span class="bd badge" style="position:static;height:44px;font-size:24px;padding:0 14px">#4</span><span style="font:300 104px Inter;letter-spacing:-4px"><span style="color:#16936a">+</span><span class="na">0</span><span style="font-size:70px">K</span></span></div>
+      <div style="font:500 22px Inter,Plex;color:#7e8884;display:flex;gap:8px;align-items:center">${SV.star}نجوم هذا الشهر</div></div>
+    <div class="col b abs" style="left:40px;top:40px;width:420px">
+      <div style="display:flex;align-items:center;gap:18px">${icon('hall', 80)}<div><div style="font:700 38px Inter;direction:ltr;text-align:right">Hallmark</div><div class="mono" style="font-size:18px;color:#8b9490;direction:ltr;text-align:right">Nutlope/hallmark</div></div></div>
+      <div style="margin-top:34px;display:flex;align-items:center;gap:14px;direction:ltr;justify-content:flex-end"><span class="bd badge" style="position:static;height:44px;font-size:24px;padding:0 14px">#5</span><span style="font:300 104px Inter;letter-spacing:-4px"><span style="color:#16936a">+</span><span class="nb">0</span><span style="font-size:70px">K</span></span></div>
+      <div style="font:500 22px Inter,Plex;color:#7e8884;display:flex;gap:8px;align-items:center">${SV.star}نجوم هذا الشهر</div></div>
+    <div class="site s1" style="background:linear-gradient(120deg,#7b4dff,#b05cff 55%,#ff6fb5);color:#fff;text-align:center">
+      <div style="position:absolute;top:24px;right:24px;width:90px;height:10px;border-radius:5px;background:rgba(255,255,255,.6)"></div>
+      <div style="margin-top:84px;font:700 44px Inter,Plex;line-height:1.3">أطلق مستقبل<br>الإنتاجية</div>
+      <div style="position:absolute;bottom:30px;left:40px;right:40px;display:flex;gap:18px">${'<div style="flex:1;height:60px;border-radius:14px;background:rgba(255,255,255,.25)"></div>'.repeat(3)}</div></div>
+    <div class="site s2" style="background:#f4f1ea;color:#1a1a1a;box-shadow:0 18px 40px rgba(0,0,0,.15)">
+      <div style="position:absolute;top:22px;right:28px;left:28px;display:flex;justify-content:space-between;font:600 17px Inter;direction:ltr"><span>VILLA</span><span style="color:#777">Rooms · Journal · Book</span></div>
+      <div style="position:absolute;right:34px;top:96px;font:400 54px Inter,Plex;line-height:1.25">بيت فوق<br><span style="color:#c0392b;font-weight:600">البحر.</span></div>
+      <div style="position:absolute;left:30px;top:96px;width:250px;height:180px;border-radius:8px;background:linear-gradient(160deg,#2c3e50,#0f2027)"></div>
+      <div style="position:absolute;right:34px;bottom:34px;width:220px;height:3px;background:#1a1a1a"></div></div>
+    <div class="tg1 pill abs" style="top:396px;right:170px;height:46px;font-size:21px;color:#d93025;padding:0 16px"><b style="width:12px;height:12px;border-radius:50%;background:#d93025;display:inline-block"></b>شكل AI</div>
+    <div class="tg2 pill abs" style="top:396px;left:170px;height:46px;font-size:21px;color:#16936a;padding:0 16px"><span class="ck" style="width:24px;height:24px">${SV.check}</span>مصمَّم</div>
+  </div>`);
+  return { c, a: c.querySelector('.col.a'), b: c.querySelector('.col.b'), na: c.querySelector('.na'), nb: c.querySelector('.nb'),
+    s1: c.querySelector('.s1'), s2: c.querySelector('.s2'), tg1: c.querySelector('.tg1'), tg2: c.querySelector('.tg2'), bds: [...c.querySelectorAll('.bd')] };
+})();
+function drawC45(t, a) {
+  const q = c45;
+  S(q.a, fadeIn(t, a, .4)); S(q.b, fadeIn(t, K.hallmark - .2, .45));
+  q.na.textContent = (30.2 * lerp(.85, 1, eo(P(t, a + .1, .9)))).toFixed(1);
+  q.nb.textContent = (28.3 * lerp(.47, 1, eo(P(t, K.hallmark - .1, .9)))).toFixed(1);
+  S(q.bds[0], popIn(t, a + .3, .4, .4)); S(q.bds[1], popIn(t, K.hallmark + .1, .4, .4));
+  S(q.s1, fadeIn(t, K.skills - .1, .5, 40)); S(q.tg1, popIn(t, K.skills + .5, .4));
+  const w = eio(P(t, K.redesign - .1, .7));
+  q.s2.style.clipPath = `inset(0 0 0 ${(1 - w) * 100}%)`; q.s2.style.visibility = w > 0 ? 'visible' : 'hidden';
+  S(q.tg2, popIn(t, K.redesign + .5, .4)); S(q.tg1, { ...popIn(t, K.skills + .5, .4), o: cl(eo(P(t, K.skills + .5, .3))) * (1 - P(t, K.redesign + .3, .3)) });
+}
+
+// ===== Card 6: Sherlock — يوزر واحد → كل الحسابات =====
+const SOC = [['#e1306c', 'IG'], ['#111', 'X'], ['#ff4500', 'r/'], ['#111', '♪'], ['#333', 'GH'], ['#ff0033', '▶'], ['#9146ff', 'Tw'], ['#e60023', 'P'], ['#1db954', '♫'], ['#5865f2', 'D']];
+const c6 = makeCard(5, `
+   <div class="rings abs" style="left:168px;top:420px;width:600px;height:380px">
+     <div style="position:absolute;inset:0;border-radius:50%;border:2px solid #edf1ef"></div>
+     <div style="position:absolute;inset:70px 110px;border-radius:50%;border:2px solid #edf1ef"></div></div>
+   <div class="un pill abs" style="left:318px;top:578px;width:300px;justify-content:center;direction:ltr;font-family:Mono">${SV.search}@username</div>
+   ${SOC.map(([c, l], k) => { const ang = Math.PI * (.08 + k * .2) - Math.PI / 2, rx = 300, ry = 185;
+      const x = 468 + Math.cos(ang) * rx - 34, y = 606 + Math.sin(ang) * ry - 34;
+      return `<div class="so abs" style="left:${x}px;top:${y}px;width:68px;height:68px;border-radius:20px;background:#fff;box-shadow:0 6px 16px rgba(0,0,0,.1);display:flex;align-items:center;justify-content:center;font:800 24px Inter;color:${c}">${l}<span class="ck" style="position:absolute;right:-8px;top:-8px;width:26px;height:26px">${SV.check}</span></div>`; }).join('')}`);
+c6.parts = { un: c6.c.querySelector('.un'), rings: c6.c.querySelector('.rings'), so: [...c6.c.querySelectorAll('.so')] };
+function drawC6(t, a) {
+  drawStats(c6, t, a);
+  const p = c6.parts;
+  S(p.rings, fadeIn(t, a + .5, .6, 0)); S(p.un, popIn(t, a + .6, .45));
+  p.so.forEach((s, k) => S(s, popIn(t, K.socials + k * .14, .4, .3)));
+  const pu = P(t, K.username, .5); if (pu > 0 && pu < 1) S(p.un, { s: 1 + Math.sin(pu * Math.PI) * .1, o: 1 });
+}
+
+// ===== Card 7: OpenMausBot — كمبيوتر خاص فيه =====
+const c7 = makeCard(6, `
+  <div class="win vm" style="left:168px;top:420px;width:600px;height:360px">
+    <div style="height:50px;display:flex;align-items:center;gap:9px;padding:0 20px;border-bottom:1px solid #eef1ef;direction:ltr"><b style="width:13px;height:13px;border-radius:50%;background:#ff5f57"></b><b style="width:13px;height:13px;border-radius:50%;background:#febc2e"></b><b style="width:13px;height:13px;border-radius:50%;background:#28c840"></b><span style="margin-left:12px;font:600 19px Inter,Plex;color:#333">جهاز افتراضي ●</span></div>
+    <div class="apps abs" style="top:84px;left:0;right:0;display:flex;justify-content:center;gap:34px">${['#e8f6ef', '#eef1ff', '#fff4e5', '#f3eefe'].map(c => `<div style="width:62px;height:62px;border-radius:16px;background:${c};box-shadow:inset 0 0 0 1px rgba(0,0,0,.06)"></div>`).join('')}</div>
+    <div class="prog abs" style="left:60px;right:60px;top:220px">${[.9, .65, .78].map(w => `<div style="height:12px;border-radius:6px;background:#dff2e9;width:${w * 100}%;margin-bottom:16px"><i style="display:block;height:100%;border-radius:6px;background:#2fbf86;width:0"></i></div>`).join('')}</div></div>
+  <div class="mb abs" style="left:420px;top:560px">${icon('bot', 96)}</div>
+  <div class="cursor cu">${SV.cursor}</div>`);
+c7.parts = { vm: c7.c.querySelector('.vm'), mb: c7.c.querySelector('.mb'), cu: c7.c.querySelector('.cu'), apps: c7.c.querySelector('.apps'), prog: [...c7.c.querySelectorAll('.prog i')] };
+function drawC7(t, a) {
+  drawStats(c7, t, a);
+  const p = c7.parts;
+  S(p.vm, { ...popIn(t, K.vm - .1, .5, .7) });
+  const mv = eio(P(t, K.vm + .4, .7));
+  S(p.mb, { ...popIn(t, a + .5, .45), x: lerp(0, 0, mv), y: lerp(0, -40, mv), s: lerp(1, .78, mv) * (P(t, a + .5, .45) < 1 ? eb(P(t, a + .5, .45)) : 1) });
+  // المؤشر يتحرك وينقر على أيقونة
+  const ct = P(t, K.work - .8, .7), click = P(t, K.work - .05, .2);
+  S(p.cu, { o: cl(P(t, K.work - .9, .2)), x: lerp(700, 470, eio(ct)), y: lerp(760, 548, eio(ct)), s: 1 - Math.sin(click * Math.PI) * .18 });
+  p.prog.forEach((b, k) => b.style.width = (eo(P(t, K.work + .1 + k * .2, .9)) * 100) + '%');
+}
+
+// ===== Card 8: Magpie — شريط القوائم =====
+const c8 = makeCard(7, `
+  <div class="menubar abs" style="left:44px;right:44px;top:420px;height:58px;border-radius:16px;background:#f6f8f7;box-shadow:inset 0 0 0 1px #e7ebe9;display:flex;align-items:center;justify-content:flex-start;gap:22px;padding:0 22px;direction:ltr;font:600 21px Inter;color:#333">
+     <span style="flex:1"></span><span style="width:22px;height:22px;border-radius:50%;background:#cfd6d3"></span><span class="mi" style="display:inline-flex;width:40px;height:40px;border-radius:10px;align-items:center;justify-content:center;background:#fff;box-shadow:0 2px 6px rgba(0,0,0,.1)">${icon('mag', 30).replace('box-shadow', 'x')}</span><span>Thu 11:16</span></div>
+  <div class="dd win abs" style="left:250px;top:500px;width:440px;height:250px;padding:22px 26px">
+     <div style="font:500 19px Inter;color:#8b9490;direction:ltr;text-align:left">Agent → Model</div>
+     <div class="r1" style="margin-top:20px;display:flex;align-items:center;gap:14px;direction:ltr;font:600 25px Inter">${icon('codex', 46)}<span>Codex</span><i class="ln1" style="flex:1;height:3px;background:#2fbf86;transform-origin:left"></i><span class="t1" style="display:inline-flex;align-items:center;gap:10px">${icon('deepseek', 46)}DeepSeek<span class="ck">${SV.check}</span></span></div>
+     <div class="r2" style="margin-top:22px;display:flex;align-items:center;gap:14px;direction:ltr;font:600 25px Inter">${icon('claude', 46)}<span>Claude Code</span><i class="ln2" style="flex:1;height:3px;background:#2fbf86;transform-origin:left"></i><span class="t2" style="display:inline-flex;align-items:center;gap:10px">${icon('kimi', 46)}Kimi<span class="ck">${SV.check}</span></span></div></div>`);
+c8.parts = { mb: c8.c.querySelector('.menubar'), dd: c8.c.querySelector('.dd'), r1: c8.c.querySelector('.r1'), r2: c8.c.querySelector('.r2'), ln1: c8.c.querySelector('.ln1'), ln2: c8.c.querySelector('.ln2'), t1: c8.c.querySelector('.t1'), t2: c8.c.querySelector('.t2') };
+function drawC8(t, a) {
+  drawStats(c8, t, a);
+  const p = c8.parts;
+  S(p.mb, fadeIn(t, a + .4, .45, -16));
+  S(p.dd, { ...fadeIn(t, K.menu - .15, .4, -20) });
+  S(p.r1, fadeIn(t, K.m_codex - .1, .3, 10)); p.ln1.style.transform = `scaleX(${eo(P(t, K.m_codex + .1, .4))})`; S(p.t1, popIn(t, K.m_ds, .4, .6));
+  S(p.r2, fadeIn(t, K.m_claude - .1, .3, 10)); p.ln2.style.transform = `scaleX(${eo(P(t, K.m_claude + .1, .4))})`; S(p.t2, popIn(t, K.m_kimi, .4, .6));
+}
+
+// ===== Card 9: الأغرب =====
+const c9 = (() => {
+  const c = add(`<div class="card">
+    <div class="pill abs tag" style="top:36px;right:40px;height:48px;font-size:23px;color:#e0552b;background:#fff4ee;box-shadow:none">${SV.flame}أغرب واحد</div>
+    <div class="badge">#9</div>
+    <div class="q abs" style="top:104px;right:40px">${icon('q', 130)}</div>
+    <div class="vi abs" style="top:104px;right:40px">${icon('vi', 130)}</div>
+    <div class="nm abs" style="top:116px;right:196px"><div class="name">VIctory</div><div class="repo">Marvisak/VIctory</div></div>
+    <div class="pc pill abs" style="top:236px;right:196px;height:48px;font-size:22px">${SV.laptop.replace(/40/g, '26')}يشتغل على ويندوز</div>
+    <div class="cnt abs" style="top:304px;right:40px;font:300 140px Inter;letter-spacing:-5px;direction:ltr">0</div>
+    <div class="cs abs" style="top:460px;right:44px;display:flex;gap:16px;align-items:center;font:500 25px Inter,Plex;color:#7e8884">${SV.star}نجوم GitHub<span class="d3 pill" style="height:42px;font-size:21px;color:#d0451b;background:#fff4ee;box-shadow:none;padding:0 14px">في أقل من ٣ أيام</span></div>
+    <div class="mini abs" style="left:40px;right:40px;top:540px;height:250px">
+      <div style="position:absolute;right:4px;top:0;font:500 22px Inter,Plex;color:#8b9490">نجوم في اليوم</div>
+      <div class="bigbar abs" style="left:24px;bottom:0;width:150px;border-radius:75px 75px 8px 8px;background:linear-gradient(90deg,#7b2ff7,#c04dff 45%,#ff7ad9);box-shadow:0 0 40px rgba(192,77,255,.45);overflow:hidden">
+         <div style="position:absolute;left:24%;width:14%;top:16px;bottom:16px;border-radius:8px;background:linear-gradient(rgba(255,255,255,.6),rgba(255,255,255,0))"></div></div>
+      <div class="qq abs" style="left:24px;bottom:0;width:150px;height:170px;border-radius:75px 75px 8px 8px;border:3px dashed #c9b7f5;display:flex;align-items:center;justify-content:center;font:700 54px Inter;color:#a77bf3">?</div>
+      <div class="pd abs" style="left:12px;top:-14px;width:180px;text-align:center;font:700 26px Inter;color:#9a3df0;direction:ltr">~5.5K/يوم</div>
+      ${REPOS.slice(0, 8).map((r, k) => `<div class="mi abs" style="right:${8 + k * 72}px;bottom:0;width:56px;display:flex;flex-direction:column;align-items:center;gap:8px">${icon(r.icon, 52)}<i style="display:block;width:40px;height:44px;border-radius:20px 20px 4px 4px;background:linear-gradient(to top,#0c5a43,#3fd39b)"></i></div>`).join('')}
+    </div>
+    <div class="rs abs" style="top:300px;left:44px">${icon('star', 92)}</div>
+  </div>`);
+  const g = s => c.querySelector(s);
+  return { c, tag: g('.tag'), badge: g('.badge'), q: g('.q'), vi: g('.vi'), nm: g('.nm'), pc: g('.pc'), cnt: g('.cnt'), cs: g('.cs'), d3: g('.d3'), mini: g('.mini'), bigbar: g('.bigbar'), qq: g('.qq'), pd: g('.pd'), mi: [...c.querySelectorAll('.mi')], rs: g('.rs') };
+})();
+function drawC9(t, a) {
+  const q = c9;
+  S(q.tag, popIn(t, a + .1, .4)); S(q.badge, popIn(t, a + .3, .4, .4));
+  S(q.q, { ...popIn(t, a + .2, .45), o: cl(P(t, a + .2, .2)) * (1 - P(t, K.gtaw - .1, .15)) });
+  const rv = P(t, K.gtaw - .1, .5); S(q.vi, { o: cl(rv * 3), s: lerp(.5, 1, eb(rv)), r: (1 - eo(rv)) * -12, b: (1 - eo(rv)) * 8 });
+  S(q.nm, fadeIn(t, K.gtaw, .4, 12));
+  S(q.pc, popIn(t, K.pc - .1, .4));
+  S(q.mini, fadeIn(t, K.last - .2, .5, 20)); q.mi.forEach((m, k) => S(m, popIn(t, K.last - .1 + k * .06, .35, .3)));
+  const ct = P(t, K.count - .1, 1.6); S(q.cnt, { o: cl(P(t, K.count - .2, .2)) });
+  q.cnt.textContent = Math.round(12738 * eo(ct)).toLocaleString('en-US');
+  S(q.cs, fadeIn(t, K.count - .15, .3, 8));
+  S(q.d3, popIn(t, K.days, .4, .4));
+  const bb = eb(P(t, K.k13 - .2, .9), 1.1); q.bigbar.style.height = (lerp(0, 230, bb)) + 'px'; S(q.qq, { o: 1 - cl(bb * 2) });
+  S(q.pd, fadeIn(t, K.k13 + .4, .35, 10));
+  S(q.rs, popIn(t, K.rockstar - .05, .45, .3));
+}
+
+// ===== النهاية: تعليق → رسالة → متابعة =====
+const endW = add(`<div class="abs" style="left:0;top:0;width:1080px;height:1150px"></div>`);
+const cbox = add(`<div class="win" style="left:72px;top:250px;width:936px;height:104px;border-radius:52px;display:flex;align-items:center;padding:0 22px;gap:18px">
+   <div class="logo" style="width:60px;height:60px">${brand.querySelector('.logo').innerHTML}</div>
+   <div class="ct" style="flex:1;font:500 32px Inter,Plex;color:#9aa4a0">أضف تعليق…</div>
+   <div class="sb" style="width:60px;height:60px;border-radius:50%;background:#cfd6d3;display:flex;align-items:center;justify-content:center">${SV.send}</div></div>`, endW);
+const ctxt = cbox.querySelector('.ct'), sbtn = cbox.querySelector('.sb');
+const dmHead = add(`<div class="abs" style="left:96px;right:96px;top:384px;display:flex;align-items:center;gap:14px;font:600 26px Inter;color:#1b2220;direction:rtl">
+   <div class="logo" style="width:40px;height:40px">${brand.querySelector('.logo').innerHTML}</div><span>${BRAND.name}</span><span style="color:#9aa4a0;font:500 23px Inter,Plex">· رسالة</span>
+   <span style="flex:1"></span><span class="fo pill" style="height:44px;font-size:21px;padding:0 16px">${SV.lock}للمتابعين فقط</span></div>`, endW);
+const fo = dmHead.querySelector('.fo');
+const dmCard = add(`<div class="win" style="left:72px;top:450px;width:936px;height:250px;padding:30px 34px">
+   <div style="font:600 30px Inter,Plex">روابط الـ ٩ مستودعات كلها</div>
+   <div class="ics" style="margin-top:30px;display:flex;gap:16px">${REPOS.map(r => icon(r.icon, 84)).join('')}</div></div>`, endW);
+const dmIcons = [...dmCard.querySelectorAll('.ics .tile')];
+const folCard = add(`<div class="win" style="left:72px;top:740px;width:936px;height:128px;display:flex;align-items:center;padding:0 30px;gap:20px">
+   <div class="logo" style="width:72px;height:72px">${brand.querySelector('.logo').innerHTML}</div>
+   <div style="flex:1"><div style="font:700 30px Inter;direction:ltr;text-align:right">${BRAND.name}</div><div style="font:500 22px Inter,Plex;color:#8b9490">${BRAND.dmLine}</div></div>
+   <div class="fb" style="height:64px;min-width:170px;padding:0 26px;border-radius:18px;background:#16936a;color:#fff;font:700 28px Inter,Plex;display:flex;align-items:center;justify-content:center">تابِع</div></div>`, endW);
+const fbtn = folCard.querySelector('.fb');
+const ecur = add(`<div class="cursor">${SV.cursor}</div>`, endW);
+function drawEnd(t, a) {
+  if (t < a - .01) { endW.style.visibility = 'hidden'; return; } endW.style.visibility = 'visible';
+  S(cbox, fadeIn(t, a + .05, .45, 30));
+  const word = 'STARS', ts = K.stars - .25;
+  const n = Math.floor(cl((t - ts) / .09, 0, word.length));
+  const sent = t >= K.dm - .25;
+  if (n === 0 && !sent) { ctxt.textContent = 'أضف تعليق…'; ctxt.style.color = '#9aa4a0'; ctxt.style.font = '500 32px Inter,Plex'; }
+  else { ctxt.textContent = word.slice(0, sent ? 5 : n); ctxt.style.color = '#111'; ctxt.style.font = '700 34px Inter'; ctxt.style.direction = 'ltr'; ctxt.style.textAlign = 'right'; }
+  sbtn.style.background = n === 5 || sent ? '#1d9bf0' : '#cfd6d3';
+  const press = P(t, K.dm - .3, .2); S(sbtn, { s: 1 - Math.sin(press * Math.PI) * .2 });
+  S(dmHead, fadeIn(t, K.dm - .1, .4, 16));
+  S(dmCard, fadeIn(t, K.dm, .45, 30));
+  dmIcons.forEach((ic, k) => S(ic, popIn(t, K.links - .1 + k * .07, .35, .3)));
+  S(folCard, fadeIn(t, K.follow - .2, .45, 30));
+  const mv = eio(P(t, K.follow + .25, .7)), ck = P(t, K.follow + .95, .18);
+  S(ecur, { o: cl(P(t, K.follow + .2, .2)) * (1 - P(t, K.follow + 2.2, .3)), x: lerp(820, 175, mv), y: lerp(1080, 812, mv), s: 1 - Math.sin(ck * Math.PI) * .2 });
+  const fol = t >= K.follow + 1.0;
+  fbtn.textContent = fol ? 'تتابعه' : 'تابِع'; fbtn.style.background = fol ? '#eef1ef' : '#16936a'; fbtn.style.color = fol ? '#333' : '#fff';
+  S(fbtn, { s: 1 - Math.sin(ck * Math.PI) * .08 });
+  S(fo, popIn(t, K.followonly - .1, .4, .4));
+}
+
+// ---------- الكابشن ----------
+const capWrap = add(`<div id="cap"></div>`);
+const GROUPS = [];
+TL.phrases.forEach(ph => ph.groups.forEach(g => { const ws = g.filter(w => !w.hidden); if (ws.length) GROUPS.push(ws); }));
+const isLat = w => /^[\x00-\x7F]+$/.test(w.text);
+GROUPS.forEach((ws, gi) => {
+  const el = add(`<div class="cg"></div>`, capWrap);
+  // الكلمات اللاتينية المتتالية تُجمع في حاوية LTR حتى لا ينعكس ترتيبها داخل السطر العربي
+  let run = null;
+  ws.forEach((w, k) => {
+    const lat = isLat(w);
+    if (lat) {
+      if (!run) { run = add(`<span class="w" style="direction:ltr;unicode-bidi:isolate"></span>`, el); el.appendChild(document.createTextNode(' ')); }
+      else run.appendChild(document.createTextNode(' '));
+      w.el = add(`<span class="w lat${w.hl ? ' hl' : ''}">${w.text}</span>`, run);
+    } else {
+      run = null;
+      const html = /^و /.test(w.text) ? `<span style="font-family:Inter,Plex">و</span><span class="lat">${w.text.slice(2)}</span>` : w.text;
+      w.el = add(`<span class="w${w.hl ? ' hl' : ''}">${html}</span>`, el);
+      el.appendChild(document.createTextNode(' '));
+    }
+  });
+  const next = GROUPS[gi + 1];
+  const st = ws[0].start, en = ws[ws.length - 1].end;
+  const out = next ? Math.min(next[0].start - .02, en + .7) : en + .9;
+  GROUPS[gi] = { el, ws, st, out };
+});
+GROUPS.forEach((g, i) => { g.inT = i ? Math.max(g.st - .28, GROUPS[i - 1].out + .12) : g.st - .28; });
+function drawCaptions(t) {
+  for (const g of GROUPS) {
+    if (t < g.inT || t > g.out + .2) { g.el.style.visibility = 'hidden'; continue; }
+    g.el.style.visibility = 'visible';
+    const o = P(t, g.out, .16);
+    S(g.el, { o: 1 - o, b: o * 12, y: -o * 6 });
+    for (const w of g.ws) {
+      const pre = P(t, Math.max(w.start - .28, g.inT), .2), on = P(t, Math.max(w.start - .04, g.inT + .02), .14);
+      if (w.hl) {
+        const x = P(t, Math.max(w.start - .04, g.inT + .02), .35);
+        S(w.el, { o: cl(pre * .3 + x * 3), s: x > 0 ? lerp(.55, 1, eb(x, 2.2)) : .9, b: x > 0 ? (1 - eo(x)) * 6 : 10, r: x > 0 ? (1 - eo(x)) * -4 : 0 });
+      } else {
+        S(w.el, { o: pre * .32 + on * .68, b: lerp(10, 0, eo(on)), y: (1 - eo(on)) * 8 });
+        w.el.style.color = on >= 1 ? '#0b0f0d' : `rgb(${lerp(140, 11, on)},${lerp(148, 15, on)},${lerp(144, 13, on)})`;
+      }
+    }
+  }
+}
+
+// ---------- جدول المشاهد ----------
+const T = k => K[k];
+const SCN = [
+  { a: 0, b: T('c1') - .12, draw: null },
+  { a: T('c1') - .12, b: T('c2') - .12, card: c1, draw: drawC1, dot: [0] },
+  { a: T('c2') - .12, b: T('c3') - .12, card: c2, draw: drawC2, dot: [1] },
+  { a: T('c3') - .12, b: T('c4') - .12, card: c3, draw: drawC3, dot: [2] },
+  { a: T('c4') - .12, b: T('c6') - .12, card: c45, draw: drawC45, dot: [3, 4] },
+  { a: T('c6') - .12, b: T('c7') - .12, card: c6, draw: drawC6, dot: [5] },
+  { a: T('c7') - .12, b: T('c8') - .12, card: c7, draw: drawC7, dot: [6] },
+  { a: T('c8') - .12, b: T('c9') - .12, card: c8, draw: drawC8, dot: [7] },
+  { a: T('c9') - .12, b: T('end') - .2, card: c9, draw: drawC9, dot: [8] },
+];
+const END_A = T('end') - .2;
+
+function drawIntro(t) {
+  const b = SCN[0].b;
+  if (t > b + .45) { intro.style.visibility = 'hidden'; return; }
+  intro.style.visibility = 'visible';
+  const o = eio(P(t, b, .35));
+  S(intro, { o: 1 - o, b: o * 14, s: 1 - o * .03 });
+  S(introPill, { o: eo(P(t, 0, .35)) });
+  introPill.style.transform = `translateX(-50%) translateY(${(1 - eo(P(t, 0, .4))) * 14}px)`;
+  bars.forEach((B, i) => {
+    const x = eb(P(t, .02 + i * .06, .75), 1.0);
+    const h = Math.max(0, B.h * x);
+    B.bar.style.height = h + 'px';
+    const top = 1020 - h;
+    B.ic.style.top = (top - 92) + 'px'; B.lab.style.top = (top - 132) + 'px';
+    const li = P(t, .2 + i * .06, .3);
+    S(B.lab, { o: li }); S(B.ic, { o: li, s: lerp(.6, 1, eb(li)) });
+  });
+  const s = P(t, K.allfree - .08, .45);
+  S(sticker, { o: cl(s * 3), s: s > 0 ? lerp(1.6, 1, eb(s, 1.4)) : 1.6, r: -7, b: (1 - eo(s)) * 6 });
+}
+function drawDots(t) {
+  const vis = t >= SCN[1].a - .1 && t < END_A + .3;
+  dotsWrap.style.visibility = vis ? 'visible' : 'hidden';
+  if (!vis) return;
+  S(dotsWrap, { o: eo(P(t, SCN[1].a, .4)) * (1 - eio(P(t, END_A, .3))), b: (1 - eo(P(t, SCN[1].a, .4))) * 8 });
+  let cur = SCN.findIndex((s, i) => i > 0 && t >= s.a && t < s.b); if (cur < 1) cur = 8;
+  const act = SCN[cur].dot || [];
+  dots.forEach((d, i) => {
+    const on = act.includes(i), done = i < Math.min(...act);
+    d.style.minWidth = on ? '64px' : '36px';
+    d.style.background = on ? 'linear-gradient(135deg,#0c5a43,#16936a)' : done ? '#cdeadb' : '#edf0ee';
+    d.style.color = on ? '#fff' : done ? '#16936a' : '#9aa4a0';
+  });
+}
+window.renderAt = function (t) {
+  blobs.forEach((B, i) => { B.b.style.transform = `translate(${Math.sin(t * .35 + i * 1.7) * 60}px,${Math.cos(t * .3 + i) * 50}px)`; });
+  drawIntro(t);
+  for (let i = 1; i < SCN.length; i++) { const s = SCN[i]; if (cardIO(s.card.c, t, s.a, s.b)) s.draw(t, s.a); }
+  drawEnd(t, END_A);
+  drawDots(t);
+  drawCaptions(t);
+};
+// ---------- المؤثرات الصوتية (تُصدّر لملف json) ----------
+(function buildSfx() {
+  cue('whoosh', 0.0, .5);
+  REPOS.forEach((_, i) => cue('pop', .3 + i * .06, .25));
+  cue('pop_big', K.allfree - .08, .9); cue('pop', K.fastest - .04, .6);
+  SCN.slice(1).forEach(s => { cue('whoosh', s.a - .08, .75); cue('ticks', s.a + .12, .35); });
+  cue('whoosh', END_A - .08, .75);
+  GROUPS.forEach(g => g.ws.forEach(w => { if (w.hl && w.key !== 'allfree') cue('pop', w.start - .04, .7); }));
+  [K.claude, K.codex, K.computer, K.phone].forEach(k => cue('blip', k, .5));
+  cue('blip', K.deepseek, .5); cue('blip', K.kimi, .5); cue('swipe', K.noapi + .05, .6);
+  cue('scan', K.scan - .1, .5); [0, 1, 2].forEach(j => cue('blip', K.findings + j * .22, .45)); [0, 1, 2].forEach(j => cue('blip_hi', K.twice + j * .12, .4));
+  cue('blip', K.hallmark, .45); cue('whoosh_soft', K.redesign - .1, .6);
+  SOC.forEach((_, k) => cue('blip', K.socials + k * .14, .32));
+  cue('pop', K.vm - .1, .5); cue('click', K.work - .05, .8);
+  cue('swipe', K.menu - .15, .5); cue('blip', K.m_ds, .45); cue('blip', K.m_kimi, .45);
+  cue("pop", K.gtaw - .1, .7); cue('ticks_long', K.count - .1, .45); cue('rise', K.k13 - .2, .55); cue('pop_big', K.rockstar - .05, .6);
+  for (let i = 0; i < 5; i++) cue('key', K.stars - .25 + i * .09, .55);
+  cue('send', K.dm - .3, .7); dmIcons.forEach((_, k) => cue('blip', K.links - .1 + k * .07, .28));
+  cue('click', K.follow + .95, .8); cue('pop', K.followonly - .1, .4);
+  window.SFX = SFX.sort((a, b) => a.t - b.t);
+})();
+window.DURATION = DUR;
+window.renderAt(0);
+document.fonts.ready.then(() => { window.READY = true; });
+</script>
+</body>
+</html>
