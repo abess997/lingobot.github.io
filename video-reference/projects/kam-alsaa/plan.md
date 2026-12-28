@@ -18,5 +18,5 @@
 **الرندر (من هذا المجلد):**
 ```bash
 node render.js video /tmp/v.mp4 && python3 audio.py /tmp/a.wav
-ffmpeg -i /tmp/v.mp4 -i /tmp/a.wav -c:v copy -af loudnorm=I=-14:TP=-1.5:LRA=11 -ar 48000 -c:a aac -b:a 192k -shortest -movflags +faststart ../../outputs/kam-alsaa.mp4
+ffmpeg -i /tmp/v.mp4 -i /tmp/a.wav -c:v copy -af "volume=2.4dB,alimiter=limit=0.76:level=false:attack=2:release=60" -ar 48000 -c:a aac -b:a 256k -shortest -movflags +faststart ../../outputs/kam-alsaa.mp4
 ```
