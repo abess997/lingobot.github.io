@@ -31,6 +31,11 @@ def load():
     return json.loads(INDEX.read_text(encoding="utf-8")) if INDEX.exists() else {}
 
 
+def available(slug):
+    fam = load().get(slug)
+    return bool(fam) and all((FONTS / fam["store"] / slug / f["file"]).exists() for f in fam["faces"])
+
+
 def find_face(slug, weight=None):
     """يرجع (بيانات العائلة، بيانات الوزن، مجلد الخط). الوزن الافتراضي: الأقرب إلى 700."""
     idx = load()
@@ -136,7 +141,7 @@ def cmd_import(a):
 
 def cmd_list(_):
     for slug, f in load().items():
-        ready = all((FONTS / f["store"] / slug / x["file"]).exists() for x in f["faces"])
+        ready = available(slug)
         weights = ",".join(map(str, sorted({x["weight"] for x in f["faces"]})))
         print(f"{'✓' if ready else '○'} {slug:26} {weights:36} {f['license']:11} {f['note']}")
     print("\n✓ جاهز   ○ يحتاج استيراد الأرشيف في هذه الجلسة")

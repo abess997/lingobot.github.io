@@ -86,15 +86,30 @@ def chunk(words, n):
     return groups
 
 
+def visual_order(parts, texts):
+    """ترتيب الكلمات من يسار الشاشة ليمينها: العربي معكوس، والكلمات الإنجليزية المتتالية تبقى بترتيبها."""
+    out, latin = [], []
+    for part, t in zip(parts, texts):
+        if re.search(r"[A-Za-z]", t) and not ARABIC.search(t):
+            latin.append(part)
+            continue
+        out += latin[::-1] + [part]
+        latin = []
+    return (out + latin[::-1])[::-1]
+
+
 def build(words, p, res):
     W, H = res
     up = (lambda s: s.upper()) if p.get("uppercase") else (lambda s: s)
     bold = -1 if p.get("bold") else 0
-    border_style = 3 if p.get("box") else 1
+    # 4 = صندوق واحد للسطر كله (خاص بـ libass، وحشوته من Shadow). النوع 3 يرسم نتوءاً فوق التشكيل
+    border_style = 4 if p.get("box") else 1
+    outline, shadow = (0, p["outline"]) if p.get("box") else (p["outline"], p["shadow"])
     back = ass_color(p.get("back_color", "#000000"), p.get("back_alpha", 0))
     outline_c = back if p.get("box") else ass_color(p["outline_color"])
     hl = ass_color(p["highlight"])
     prim = ass_color(p["primary"])
+    prim_alt = prim[:-1] + ("E" if prim[-1] != "E" else "F")
     header = f"""[Script Info]
 ScriptType: v4.00+
 PlayResX: {W}
@@ -104,7 +119,7 @@ ScaledBorderAndShadow: yes
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: Cap,{p['font']},{p['size']},{prim},{hl},{outline_c},{back},{bold},0,0,0,100,100,0,0,{border_style},{p['outline']},{p['shadow']},{p['alignment']},90,90,{p['margin_v']},1
+Style: Cap,{p['font']},{p['size']},{prim},{hl},{outline_c},{back},{bold},0,0,0,100,100,0,0,{border_style},{outline},{shadow},{p['alignment']},90,90,{p['margin_v']},1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
@@ -117,6 +132,8 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
         rtl = any(ARABIC.search(w["text"]) for w in g)
         if mode == "line":
             text = " ".join(esc(up(w["text"])) for w in g)
+            if rtl:  # RLE: اتجاه السطر من اليمين حتى لو بدأ بكلمة إنجليزية
+                text = "\u202b" + text + "\u202c"
             events.append((g[0]["start"], g_end, r"{\fad(80,60)}" + text))
             continue
         if mode == "word":
@@ -133,13 +150,16 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
                 if j == i:
                     anim = r"\fscx100\fscy100\t(0,70,\fscx118\fscy118)\t(70,150,\fscx108\fscy108)" if p.get("pop") else ""
                     parts.append(f"{{\\c{hl}{anim}}}{t}{{\\r}}")
+                elif rtl:
+                    # libass يدمج الكلمات المتجاورة ذات النمط المتطابق ثم يعكسها؛ فارق لون غير مرئي يعزل كل كلمة
+                    parts.append(f"{{\\c{prim_alt if j % 2 else prim}}}{t}{{\\r}}")
                 else:
                     parts.append(t)
             prefix = r"{\fad(60,0)}" if i == 0 else ""
             if rtl:
-                # وسوم الألوان تقسم السطر إلى أجزاء، و libass يرصّ الأجزاء من اليسار لليمين
-                # → نعكس ترتيب الكلمات يدوياً ونمنع الالتفاف (\q2) حتى يُقرأ العربي صحيحاً.
-                parts.reverse()
+                # كل كلمة جزء مستقل، و libass يرصّ الأجزاء من اليسار لليمين
+                # → نرتبها بصرياً بأنفسنا ونمنع الالتفاف (\q2) حتى يُقرأ العربي صحيحاً.
+                parts = visual_order(parts, [w["text"] for w in g])
                 prefix += r"{\q2}"
             events.append((s, e, prefix + " ".join(parts)))
     lines = [f"Dialogue: 0,{ass_time(s)},{ass_time(e)},Cap,,0,0,0,,{t}" for s, e, t in events]
@@ -190,6 +210,10 @@ def main():
     # خط المكتبة: من --font، أو من preset فيه "font_slug"
     slug = a.font or p.get("font_slug")
     folder = None
+    if slug and not a.font and not fontlib.available(slug):
+        print(f"⚠⚠ خط المستخدم المفضل «{slug}» غير مستورد في هذه الجلسة — استُخدم {p['font']} بدلاً منه.\n"
+              "   اطلب أرشيف الخطوط ثم: python3 tools/fonts.py import <الأرشيف>")
+        slug = None
     if slug:
         fam, face, folder = fontlib.find_face(slug, a.weight or p.get("font_weight"))
         # bold=False: الوزن محدد باسم الخط نفسه، و Bold يضيف تسميكاً صناعياً فوقه
