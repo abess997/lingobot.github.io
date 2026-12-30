@@ -130,7 +130,7 @@ def cmd_import(a):
                 shutil.copyfile(p, dest / meta["file"])
             for t in folder.glob("OFL*.txt"):
                 shutil.copyfile(t, dest / t.name)
-            idx[slug] = {"title": title, "store": store, "license": kind,
+            idx[slug] = {**idx.get(slug, {}), "title": title, "store": store, "license": kind,
                          "note": idx.get(slug, {}).get("note", ""),
                          "faces": sorted((m for _, m in faces), key=lambda m: (m["italic"], m["weight"], m["file"]))}
     if not groups:

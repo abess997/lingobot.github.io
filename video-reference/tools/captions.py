@@ -86,6 +86,16 @@ def chunk(words, n):
     return groups
 
 
+MARKS = "\u064b-\u065f\u0670"
+SWASH_YEH = re.compile(rf"(?<=[اأإآٱدذرزژوؤةء])([{MARKS}]*)([ىيیئ])(?![{MARKS}]*\w)")
+
+
+def short_yeh(text):
+    """ياء آخر الكلمة بعد حرف غير متصل (المحتوى، السعودي) تُرسم بذيل طويل في بعض الخطوط؛
+    ZWJ قبلها يجبر الخط على شكلها النهائي القصير نفسه المستخدم في «على» و«في»."""
+    return SWASH_YEH.sub("\\1\u200d\\2", text)
+
+
 def visual_order(parts, texts):
     """ترتيب الكلمات من يسار الشاشة ليمينها: العربي معكوس، والكلمات الإنجليزية المتتالية تبقى بترتيبها."""
     out, latin = [], []
@@ -218,6 +228,8 @@ def main():
         fam, face, folder = fontlib.find_face(slug, a.weight or p.get("font_weight"))
         # bold=False: الوزن محدد باسم الخط نفسه، و Bold يضيف تسميكاً صناعياً فوقه
         p = {**p, "font": face["ass_name"], "bold": False, "size": round(p["size"] * face["size_scale"])}
+        if fam.get("short_yeh"):
+            words = [{**w, "text": short_yeh(w["text"])} for w in words]
         if fam["note"]:
             print(f"⚠ {fam['title']}: {fam['note']}")
         if not face["latin"] and any(re.search("[A-Za-z]", w["text"]) for w in words):
