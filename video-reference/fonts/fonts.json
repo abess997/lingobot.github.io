@@ -1,0 +1,1643 @@
+{
+ "alexandria": {
+  "title": "Alexandria",
+  "store": "open",
+  "license": "OFL-1.1",
+  "note": "",
+  "faces": [
+   {
+    "file": "Alexandria-ExtraLight.ttf",
+    "ass_name": "Alexandria ExtraLight",
+    "weight": 250,
+    "italic": false,
+    "size_scale": 1.41,
+    "latin": true
+   },
+   {
+    "file": "Alexandria-Thin.ttf",
+    "ass_name": "Alexandria Thin",
+    "weight": 250,
+    "italic": false,
+    "size_scale": 1.41,
+    "latin": true
+   },
+   {
+    "file": "Alexandria-Light.ttf",
+    "ass_name": "Alexandria Light",
+    "weight": 300,
+    "italic": false,
+    "size_scale": 1.39,
+    "latin": true
+   },
+   {
+    "file": "Alexandria-Regular.ttf",
+    "ass_name": "Alexandria Regular",
+    "weight": 400,
+    "italic": false,
+    "size_scale": 1.38,
+    "latin": true
+   },
+   {
+    "file": "Alexandria-Medium.ttf",
+    "ass_name": "Alexandria Medium",
+    "weight": 500,
+    "italic": false,
+    "size_scale": 1.36,
+    "latin": true
+   },
+   {
+    "file": "Alexandria-SemiBold.ttf",
+    "ass_name": "Alexandria SemiBold",
+    "weight": 600,
+    "italic": false,
+    "size_scale": 1.33,
+    "latin": true
+   },
+   {
+    "file": "Alexandria-Bold.ttf",
+    "ass_name": "Alexandria Bold",
+    "weight": 700,
+    "italic": false,
+    "size_scale": 1.31,
+    "latin": true
+   },
+   {
+    "file": "Alexandria-ExtraBold.ttf",
+    "ass_name": "Alexandria ExtraBold",
+    "weight": 800,
+    "italic": false,
+    "size_scale": 1.28,
+    "latin": true
+   },
+   {
+    "file": "Alexandria-Black.ttf",
+    "ass_name": "Alexandria Black",
+    "weight": 900,
+    "italic": false,
+    "size_scale": 1.25,
+    "latin": true
+   }
+  ]
+ },
+ "almarai": {
+  "title": "Almarai",
+  "store": "open",
+  "license": "OFL-1.1",
+  "note": "",
+  "faces": [
+   {
+    "file": "Almarai-Light.ttf",
+    "ass_name": "Almarai Light",
+    "weight": 300,
+    "italic": false,
+    "size_scale": 1.42,
+    "latin": true
+   },
+   {
+    "file": "Almarai-Regular.ttf",
+    "ass_name": "Almarai",
+    "weight": 400,
+    "italic": false,
+    "size_scale": 1.42,
+    "latin": true
+   },
+   {
+    "file": "Almarai-Bold.ttf",
+    "ass_name": "Almarai Bold",
+    "weight": 700,
+    "italic": false,
+    "size_scale": 1.42,
+    "latin": true
+   },
+   {
+    "file": "Almarai-ExtraBold.ttf",
+    "ass_name": "Almarai Extrabold",
+    "weight": 800,
+    "italic": false,
+    "size_scale": 1.42,
+    "latin": true
+   }
+  ]
+ },
+ "amiri": {
+  "title": "Amiri",
+  "store": "open",
+  "license": "OFL-1.1",
+  "note": "",
+  "faces": [
+   {
+    "file": "Amiri-Regular.ttf",
+    "ass_name": "Amiri Regular",
+    "weight": 400,
+    "italic": false,
+    "size_scale": 2.0,
+    "latin": true
+   },
+   {
+    "file": "Amiri-Bold.ttf",
+    "ass_name": "Amiri Bold",
+    "weight": 700,
+    "italic": false,
+    "size_scale": 2.0,
+    "latin": true
+   },
+   {
+    "file": "Amiri-Italic.ttf",
+    "ass_name": "Amiri Italic",
+    "weight": 400,
+    "italic": true,
+    "size_scale": 2.0,
+    "latin": true
+   },
+   {
+    "file": "Amiri-BoldItalic.ttf",
+    "ass_name": "Amiri Bold Italic",
+    "weight": 700,
+    "italic": true,
+    "size_scale": 2.0,
+    "latin": true
+   }
+  ]
+ },
+ "arabic-poetry": {
+  "title": "Arabic Poetry",
+  "store": "local",
+  "license": "restricted",
+  "note": "",
+  "faces": [
+   {
+    "file": "ArabicPoetryExtended-Medium.otf",
+    "ass_name": "ArabicPoetryExtended-Medium",
+    "weight": 500,
+    "italic": false,
+    "size_scale": 1.88,
+    "latin": true
+   }
+  ],
+  "short_yeh": true
+ },
+ "baloo-bhaijaan-2": {
+  "title": "Baloo Bhaijaan 2",
+  "store": "open",
+  "license": "OFL-1.1",
+  "note": "",
+  "faces": [
+   {
+    "file": "BalooBhaijaan2-Bold.ttf",
+    "ass_name": "Baloo Bhaijaan 2 Bold",
+    "weight": 700,
+    "italic": false,
+    "size_scale": 1.65,
+    "latin": true
+   }
+  ]
+ },
+ "bixie": {
+  "title": "BIXIE",
+  "store": "local",
+  "license": "restricted",
+  "note": "لا يحتوي أرقام 123 (استخدم ١٢٣)",
+  "faces": [
+   {
+    "file": "BIXIE.ttf",
+    "ass_name": "BIXIE",
+    "weight": 400,
+    "italic": false,
+    "size_scale": 1.96,
+    "latin": false
+   }
+  ]
+ },
+ "cairo": {
+  "title": "Cairo",
+  "store": "open",
+  "license": "OFL-1.1",
+  "note": "",
+  "faces": [
+   {
+    "file": "Cairo-ExtraLight.ttf",
+    "ass_name": "Cairo ExtraLight",
+    "weight": 250,
+    "italic": false,
+    "size_scale": 1.68,
+    "latin": true
+   },
+   {
+    "file": "Cairo-Light.ttf",
+    "ass_name": "Cairo Light",
+    "weight": 300,
+    "italic": false,
+    "size_scale": 1.69,
+    "latin": true
+   },
+   {
+    "file": "Cairo-Regular.ttf",
+    "ass_name": "Cairo Regular",
+    "weight": 400,
+    "italic": false,
+    "size_scale": 1.71,
+    "latin": true
+   },
+   {
+    "file": "Cairo-Medium.ttf",
+    "ass_name": "Cairo Medium",
+    "weight": 500,
+    "italic": false,
+    "size_scale": 1.72,
+    "latin": true
+   },
+   {
+    "file": "Cairo-SemiBold.ttf",
+    "ass_name": "Cairo SemiBold",
+    "weight": 600,
+    "italic": false,
+    "size_scale": 1.72,
+    "latin": true
+   },
+   {
+    "file": "Cairo-Bold.ttf",
+    "ass_name": "Cairo Bold",
+    "weight": 700,
+    "italic": false,
+    "size_scale": 1.74,
+    "latin": true
+   },
+   {
+    "file": "Cairo-ExtraBold.ttf",
+    "ass_name": "Cairo ExtraBold",
+    "weight": 800,
+    "italic": false,
+    "size_scale": 1.75,
+    "latin": true
+   },
+   {
+    "file": "Cairo-Black.ttf",
+    "ass_name": "Cairo Black",
+    "weight": 900,
+    "italic": false,
+    "size_scale": 1.76,
+    "latin": true
+   }
+  ]
+ },
+ "cairo-play": {
+  "title": "Cairo Play",
+  "store": "open",
+  "license": "OFL-1.1",
+  "note": "",
+  "faces": [
+   {
+    "file": "CairoPlay-Medium.ttf",
+    "ass_name": "Cairo Play Medium",
+    "weight": 500,
+    "italic": false,
+    "size_scale": 1.72,
+    "latin": true
+   }
+  ]
+ },
+ "cooper-arabic": {
+  "title": "Cooper Arabic",
+  "store": "local",
+  "license": "restricted",
+  "note": "مسموح تجارياً، ممنوع إعادة رفع الملف. بلا أرقام (تظهر بخط بديل)",
+  "faces": [
+   {
+    "file": "CooperArabic-Regular.ttf",
+    "ass_name": "Cooper Arabic Regular",
+    "weight": 400,
+    "italic": false,
+    "size_scale": 0.84,
+    "latin": false
+   }
+  ]
+ },
+ "dg-ghareeb": {
+  "title": "DG Ghareeb",
+  "store": "local",
+  "license": "restricted",
+  "note": "",
+  "faces": [
+   {
+    "file": "DGGhareeb.ttf",
+    "ass_name": "DG Ghareeb",
+    "weight": 400,
+    "italic": false,
+    "size_scale": 1.46,
+    "latin": true
+   },
+   {
+    "file": "DGGhareeb-Bold.ttf",
+    "ass_name": "DG Ghareeb Bold",
+    "weight": 700,
+    "italic": false,
+    "size_scale": 1.44,
+    "latin": true
+   }
+  ]
+ },
+ "dg-modal3at": {
+  "title": "DG Modal3at",
+  "store": "local",
+  "license": "restricted",
+  "note": "",
+  "faces": [
+   {
+    "file": "DGModal3at.ttf",
+    "ass_name": "DG Modal3at",
+    "weight": 500,
+    "italic": false,
+    "size_scale": 1.79,
+    "latin": true
+   },
+   {
+    "file": "DGModal3at-Bold.ttf",
+    "ass_name": "DG Modal3at Bold",
+    "weight": 700,
+    "italic": false,
+    "size_scale": 1.82,
+    "latin": true
+   }
+  ]
+ },
+ "dg-rafah": {
+  "title": "DG Rafah",
+  "store": "local",
+  "license": "restricted",
+  "note": "",
+  "faces": [
+   {
+    "file": "DGRafah-Regular.ttf",
+    "ass_name": "DG Rafah Regular",
+    "weight": 400,
+    "italic": false,
+    "size_scale": 1.42,
+    "latin": true
+   }
+  ]
+ },
+ "din-next-arabic": {
+  "title": "DIN Next Arabic",
+  "store": "local",
+  "license": "restricted",
+  "note": "خط تجاري مدفوع (Linotype) وليس مجانياً — يحتاج رخصة قبل النشر",
+  "faces": [
+   {
+    "file": "DINNextLTW23-UltraLight.otf",
+    "ass_name": "DIN Next LT W23 Ultra Light",
+    "weight": 250,
+    "italic": false,
+    "size_scale": 1.41,
+    "latin": true
+   },
+   {
+    "file": "DINNextLTW23-Light.otf",
+    "ass_name": "DIN Next LT W23 Light",
+    "weight": 300,
+    "italic": false,
+    "size_scale": 1.41,
+    "latin": true
+   },
+   {
+    "file": "DINNextLTW23-Regular.otf",
+    "ass_name": "DIN Next LT W23 Regular",
+    "weight": 400,
+    "italic": false,
+    "size_scale": 1.41,
+    "latin": true
+   },
+   {
+    "file": "DINNextLTW23-Medium.otf",
+    "ass_name": "DIN Next LT W23 Medium",
+    "weight": 500,
+    "italic": false,
+    "size_scale": 1.41,
+    "latin": true
+   },
+   {
+    "file": "DINNextLTW23-Bold.otf",
+    "ass_name": "DIN Next LT W23 Bold",
+    "weight": 700,
+    "italic": false,
+    "size_scale": 1.41,
+    "latin": true
+   },
+   {
+    "file": "DINNextLTW23-Heavy.otf",
+    "ass_name": "DIN Next LT W23 Heavy",
+    "weight": 750,
+    "italic": false,
+    "size_scale": 1.41,
+    "latin": true
+   },
+   {
+    "file": "DINNextLTW23-Black.otf",
+    "ass_name": "DIN Next LT W23 Black",
+    "weight": 900,
+    "italic": false,
+    "size_scale": 1.41,
+    "latin": true
+   }
+  ]
+ },
+ "droid-arabic-kufi": {
+  "title": "Droid Arabic Kufi",
+  "store": "open",
+  "license": "Apache-2.0",
+  "note": "لا يحتوي أرقام 123 (استخدم ١٢٣)",
+  "faces": [
+   {
+    "file": "DroidArabicKufi.ttf",
+    "ass_name": "Droid Arabic Kufi",
+    "weight": 400,
+    "italic": false,
+    "size_scale": 1.63,
+    "latin": false
+   },
+   {
+    "file": "DroidArabicKufi-Bold.ttf",
+    "ass_name": "Droid Arabic Kufi Bold",
+    "weight": 700,
+    "italic": false,
+    "size_scale": 1.63,
+    "latin": false
+   }
+  ]
+ },
+ "droid-arabic-naskh": {
+  "title": "Droid Arabic Naskh",
+  "store": "open",
+  "license": "Apache-2.0",
+  "note": "لا يحتوي أرقام 123 (استخدم ١٢٣)",
+  "faces": [
+   {
+    "file": "DroidArabicNaskh.ttf",
+    "ass_name": "Droid Arabic Naskh",
+    "weight": 400,
+    "italic": false,
+    "size_scale": 1.6,
+    "latin": false
+   },
+   {
+    "file": "DroidArabicNaskh-Bold.ttf",
+    "ass_name": "Droid Arabic Naskh Bold",
+    "weight": 700,
+    "italic": false,
+    "size_scale": 1.6,
+    "latin": false
+   }
+  ]
+ },
+ "el-messiri": {
+  "title": "El Messiri",
+  "store": "open",
+  "license": "OFL-1.1",
+  "note": "",
+  "faces": [
+   {
+    "file": "ElMessiri-Regular.ttf",
+    "ass_name": "ElMessiri-Regular",
+    "weight": 400,
+    "italic": false,
+    "size_scale": 1.55,
+    "latin": true
+   },
+   {
+    "file": "ElMessiri-Medium.ttf",
+    "ass_name": "ElMessiri-Medium",
+    "weight": 500,
+    "italic": false,
+    "size_scale": 1.55,
+    "latin": true
+   },
+   {
+    "file": "ElMessiri-SemiBold.ttf",
+    "ass_name": "ElMessiri-SemiBold",
+    "weight": 600,
+    "italic": false,
+    "size_scale": 1.55,
+    "latin": true
+   },
+   {
+    "file": "ElMessiri-Bold.ttf",
+    "ass_name": "El Messiri Bold",
+    "weight": 700,
+    "italic": false,
+    "size_scale": 1.55,
+    "latin": true
+   }
+  ]
+ },
+ "galaxy": {
+  "title": "Galaxy",
+  "store": "local",
+  "license": "restricted",
+  "note": "بلا أرقام (تظهر بخط بديل)",
+  "faces": [
+   {
+    "file": "AAGALAXY-Bold.otf",
+    "ass_name": "AA-GALAXY Bold",
+    "weight": 700,
+    "italic": false,
+    "size_scale": 1.2,
+    "latin": false
+   },
+   {
+    "file": "AAGALAXY-solid.otf",
+    "ass_name": "AA-GALAXY solid",
+    "weight": 700,
+    "italic": false,
+    "size_scale": 1.2,
+    "latin": false
+   }
+  ]
+ },
+ "ibm-plex-sans-arabic": {
+  "title": "IBM Plex Sans Arabic",
+  "store": "open",
+  "license": "OFL-1.1",
+  "note": "",
+  "faces": [
+   {
+    "file": "IBMPlexSansArabic-Thin.ttf",
+    "ass_name": "IBM Plex Sans Arabic Thin",
+    "weight": 100,
+    "italic": false,
+    "size_scale": 1.53,
+    "latin": true
+   },
+   {
+    "file": "IBMPlexSansArabic-ExtraLight.ttf",
+    "ass_name": "IBM Plex Sans Arabic ExtraLight",
+    "weight": 200,
+    "italic": false,
+    "size_scale": 1.53,
+    "latin": true
+   },
+   {
+    "file": "IBMPlexSansArabic-Light.ttf",
+    "ass_name": "IBM Plex Sans Arabic Light",
+    "weight": 300,
+    "italic": false,
+    "size_scale": 1.53,
+    "latin": true
+   },
+   {
+    "file": "IBMPlexSansArabic-Regular.ttf",
+    "ass_name": "IBM Plex Sans Arabic Regular",
+    "weight": 400,
+    "italic": false,
+    "size_scale": 1.53,
+    "latin": true
+   },
+   {
+    "file": "IBMPlexSansArabic-Medium.ttf",
+    "ass_name": "IBM Plex Sans Arabic Medium",
+    "weight": 500,
+    "italic": false,
+    "size_scale": 1.53,
+    "latin": true
+   },
+   {
+    "file": "IBMPlexSansArabic-SemiBold.ttf",
+    "ass_name": "IBM Plex Sans Arabic SemiBold",
+    "weight": 600,
+    "italic": false,
+    "size_scale": 1.53,
+    "latin": true
+   },
+   {
+    "file": "IBMPlexSansArabic-Bold.ttf",
+    "ass_name": "IBM Plex Sans Arabic Bold",
+    "weight": 700,
+    "italic": false,
+    "size_scale": 1.53,
+    "latin": true
+   }
+  ]
+ },
+ "ko-rubbama": {
+  "title": "KO Rubbama",
+  "store": "local",
+  "license": "restricted",
+  "note": "",
+  "faces": [
+   {
+    "file": "KORubbama-Black.ttf",
+    "ass_name": "KO Rubbama",
+    "weight": 700,
+    "italic": false,
+    "size_scale": 1.54,
+    "latin": false
+   }
+  ]
+ },
+ "ko-sans": {
+  "title": "KO Sans",
+  "store": "local",
+  "license": "restricted",
+  "note": "",
+  "faces": [
+   {
+    "file": "KOSans-Thin.otf",
+    "ass_name": "KOSans-Thin",
+    "weight": 100,
+    "italic": false,
+    "size_scale": 1.3,
+    "latin": false
+   },
+   {
+    "file": "KOSans-ExtraLight.otf",
+    "ass_name": "KOSans-ExtraLight",
+    "weight": 200,
+    "italic": false,
+    "size_scale": 1.33,
+    "latin": false
+   },
+   {
+    "file": "KOSans-Light.otf",
+    "ass_name": "KOSans-Light",
+    "weight": 300,
+    "italic": false,
+    "size_scale": 1.35,
+    "latin": false
+   },
+   {
+    "file": "KOSans-Regular.otf",
+    "ass_name": "KOSans-Regular",
+    "weight": 400,
+    "italic": false,
+    "size_scale": 1.38,
+    "latin": false
+   },
+   {
+    "file": "KOSans-Medium.otf",
+    "ass_name": "KOSans-Medium",
+    "weight": 500,
+    "italic": false,
+    "size_scale": 1.41,
+    "latin": false
+   },
+   {
+    "file": "KOSans-SemiBold.otf",
+    "ass_name": "KOSans-SemiBold",
+    "weight": 600,
+    "italic": false,
+    "size_scale": 1.44,
+    "latin": false
+   },
+   {
+    "file": "KOSans-Bold.otf",
+    "ass_name": "KOSans-Bold",
+    "weight": 700,
+    "italic": false,
+    "size_scale": 1.47,
+    "latin": false
+   }
+  ]
+ },
+ "kufam": {
+  "title": "Kufam",
+  "store": "open",
+  "license": "OFL-1.1",
+  "note": "",
+  "faces": [
+   {
+    "file": "Kufam-Regular.ttf",
+    "ass_name": "Kufam Regular",
+    "weight": 400,
+    "italic": false,
+    "size_scale": 1.98,
+    "latin": true
+   },
+   {
+    "file": "Kufam-Medium.ttf",
+    "ass_name": "Kufam Medium",
+    "weight": 500,
+    "italic": false,
+    "size_scale": 1.98,
+    "latin": true
+   },
+   {
+    "file": "Kufam-SemiBold.ttf",
+    "ass_name": "Kufam SemiBold",
+    "weight": 600,
+    "italic": false,
+    "size_scale": 1.98,
+    "latin": true
+   },
+   {
+    "file": "Kufam-Bold.ttf",
+    "ass_name": "Kufam Bold",
+    "weight": 700,
+    "italic": false,
+    "size_scale": 1.98,
+    "latin": true
+   },
+   {
+    "file": "Kufam-ExtraBold.ttf",
+    "ass_name": "Kufam ExtraBold",
+    "weight": 800,
+    "italic": false,
+    "size_scale": 1.98,
+    "latin": true
+   },
+   {
+    "file": "Kufam-Black.ttf",
+    "ass_name": "Kufam Black",
+    "weight": 900,
+    "italic": false,
+    "size_scale": 1.98,
+    "latin": true
+   },
+   {
+    "file": "Kufam-Italic.ttf",
+    "ass_name": "Kufam Italic",
+    "weight": 400,
+    "italic": true,
+    "size_scale": 1.98,
+    "latin": true
+   },
+   {
+    "file": "Kufam-MediumItalic.ttf",
+    "ass_name": "Kufam Medium Italic",
+    "weight": 500,
+    "italic": true,
+    "size_scale": 1.98,
+    "latin": true
+   },
+   {
+    "file": "Kufam-SemiBoldItalic.ttf",
+    "ass_name": "Kufam SemiBold Italic",
+    "weight": 600,
+    "italic": true,
+    "size_scale": 1.98,
+    "latin": true
+   },
+   {
+    "file": "Kufam-BoldItalic.ttf",
+    "ass_name": "Kufam Bold Italic",
+    "weight": 700,
+    "italic": true,
+    "size_scale": 1.98,
+    "latin": true
+   },
+   {
+    "file": "Kufam-ExtraBoldItalic.ttf",
+    "ass_name": "Kufam ExtraBold Italic",
+    "weight": 800,
+    "italic": true,
+    "size_scale": 1.98,
+    "latin": true
+   },
+   {
+    "file": "Kufam-BlackItalic.ttf",
+    "ass_name": "Kufam Black Italic",
+    "weight": 900,
+    "italic": true,
+    "size_scale": 1.98,
+    "latin": true
+   }
+  ]
+ },
+ "lama-sans": {
+  "title": "Lama Sans",
+  "store": "local",
+  "license": "restricted",
+  "note": "",
+  "faces": [
+   {
+    "file": "LamaSans-Thin.ttf",
+    "ass_name": "Lama Sans Thin",
+    "weight": 100,
+    "italic": false,
+    "size_scale": 1.13,
+    "latin": true
+   },
+   {
+    "file": "LamaSans-ExtraLight.ttf",
+    "ass_name": "Lama Sans ExtraLight",
+    "weight": 200,
+    "italic": false,
+    "size_scale": 1.13,
+    "latin": true
+   },
+   {
+    "file": "LamaSans-Light.ttf",
+    "ass_name": "Lama Sans Light",
+    "weight": 300,
+    "italic": false,
+    "size_scale": 1.13,
+    "latin": true
+   },
+   {
+    "file": "LamaSans-Regular.ttf",
+    "ass_name": "Lama Sans Regular",
+    "weight": 400,
+    "italic": false,
+    "size_scale": 1.13,
+    "latin": true
+   },
+   {
+    "file": "LamaSans-Medium.ttf",
+    "ass_name": "Lama Sans Medium",
+    "weight": 500,
+    "italic": false,
+    "size_scale": 1.13,
+    "latin": true
+   },
+   {
+    "file": "LamaSans-SemiBold.ttf",
+    "ass_name": "Lama Sans SemiBold",
+    "weight": 600,
+    "italic": false,
+    "size_scale": 1.13,
+    "latin": true
+   },
+   {
+    "file": "LamaSans-Bold.ttf",
+    "ass_name": "Lama Sans Bold",
+    "weight": 700,
+    "italic": false,
+    "size_scale": 1.13,
+    "latin": true
+   },
+   {
+    "file": "LamaSans-ExtraBold.ttf",
+    "ass_name": "Lama Sans ExtraBold",
+    "weight": 800,
+    "italic": false,
+    "size_scale": 1.13,
+    "latin": true
+   },
+   {
+    "file": "LamaSans-Black.ttf",
+    "ass_name": "Lama Sans Black",
+    "weight": 900,
+    "italic": false,
+    "size_scale": 1.13,
+    "latin": true
+   },
+   {
+    "file": "LamaSans-ThinItalic.ttf",
+    "ass_name": "Lama Sans Thin Italic",
+    "weight": 100,
+    "italic": true,
+    "size_scale": 1.13,
+    "latin": true
+   },
+   {
+    "file": "LamaSans-ExtraLightItalic.ttf",
+    "ass_name": "Lama Sans ExtraLight Italic",
+    "weight": 200,
+    "italic": true,
+    "size_scale": 1.13,
+    "latin": true
+   },
+   {
+    "file": "LamaSans-LightItalic.ttf",
+    "ass_name": "Lama Sans Light Italic",
+    "weight": 300,
+    "italic": true,
+    "size_scale": 1.13,
+    "latin": true
+   },
+   {
+    "file": "LamaSans-RegularItalic.ttf",
+    "ass_name": "Lama Sans Regular Italic",
+    "weight": 400,
+    "italic": true,
+    "size_scale": 1.13,
+    "latin": true
+   },
+   {
+    "file": "LamaSans-MediumItalic.ttf",
+    "ass_name": "Lama Sans Medium Italic",
+    "weight": 500,
+    "italic": true,
+    "size_scale": 1.13,
+    "latin": true
+   },
+   {
+    "file": "LamaSans-SemiBoldItalic.ttf",
+    "ass_name": "Lama Sans SemiBold Italic",
+    "weight": 600,
+    "italic": true,
+    "size_scale": 1.13,
+    "latin": true
+   },
+   {
+    "file": "LamaSans-BoldItalic.ttf",
+    "ass_name": "Lama Sans Bold Italic",
+    "weight": 700,
+    "italic": true,
+    "size_scale": 1.13,
+    "latin": true
+   },
+   {
+    "file": "LamaSans-ExtraBoldItalic.ttf",
+    "ass_name": "Lama Sans ExtraBold Italic",
+    "weight": 800,
+    "italic": true,
+    "size_scale": 1.13,
+    "latin": true
+   },
+   {
+    "file": "LamaSans-BlackItalic.ttf",
+    "ass_name": "Lama Sans Black Italic",
+    "weight": 900,
+    "italic": true,
+    "size_scale": 1.13,
+    "latin": true
+   }
+  ]
+ },
+ "lateef": {
+  "title": "Lateef",
+  "store": "local",
+  "license": "restricted",
+  "note": "الأرقام تظهر فراغاً — لا تستخدمه مع أرقام",
+  "faces": [
+   {
+    "file": "LateefFont-Regular.otf",
+    "ass_name": "LateefFont-Regular",
+    "weight": 400,
+    "italic": false,
+    "size_scale": 0.83,
+    "latin": true
+   },
+   {
+    "file": "LateefroundedFont-Regular.otf",
+    "ass_name": "LateefroundedFont-Regular",
+    "weight": 400,
+    "italic": false,
+    "size_scale": 0.83,
+    "latin": true
+   }
+  ]
+ },
+ "laxr": {
+  "title": "LAXR",
+  "store": "local",
+  "license": "restricted",
+  "note": "مكتوب داخل الملف: غير مسموح للاستخدام التجاري",
+  "faces": [
+   {
+    "file": "LAXR.otf",
+    "ass_name": "LAXR",
+    "weight": 700,
+    "italic": false,
+    "size_scale": 1.46,
+    "latin": false
+   }
+  ]
+ },
+ "mada": {
+  "title": "Mada",
+  "store": "open",
+  "license": "OFL-1.1",
+  "note": "",
+  "faces": [
+   {
+    "file": "Mada-Regular.ttf",
+    "ass_name": "Mada-Regular",
+    "weight": 400,
+    "italic": false,
+    "size_scale": 1.42,
+    "latin": true
+   },
+   {
+    "file": "Mada-Medium.ttf",
+    "ass_name": "Mada Medium",
+    "weight": 500,
+    "italic": false,
+    "size_scale": 1.16,
+    "latin": true
+   },
+   {
+    "file": "Mada-Black.ttf",
+    "ass_name": "Mada-Black",
+    "weight": 900,
+    "italic": false,
+    "size_scale": 1.54,
+    "latin": true
+   }
+  ]
+ },
+ "markazi-text": {
+  "title": "Markazi Text",
+  "store": "open",
+  "license": "OFL-1.1",
+  "note": "",
+  "faces": [
+   {
+    "file": "MarkaziText-Regular.ttf",
+    "ass_name": "Markazi Text Regular",
+    "weight": 400,
+    "italic": false,
+    "size_scale": 1.66,
+    "latin": true
+   },
+   {
+    "file": "MarkaziText-Medium.ttf",
+    "ass_name": "Markazi Text Medium",
+    "weight": 500,
+    "italic": false,
+    "size_scale": 1.64,
+    "latin": true
+   },
+   {
+    "file": "MarkaziText-SemiBold.ttf",
+    "ass_name": "Markazi Text SemiBold",
+    "weight": 600,
+    "italic": false,
+    "size_scale": 1.61,
+    "latin": true
+   },
+   {
+    "file": "MarkaziText-Bold.ttf",
+    "ass_name": "Markazi Text Bold",
+    "weight": 700,
+    "italic": false,
+    "size_scale": 1.59,
+    "latin": true
+   }
+  ]
+ },
+ "medad-pronz": {
+  "title": "Medad Pronz",
+  "store": "local",
+  "license": "restricted",
+  "note": "",
+  "faces": [
+   {
+    "file": "MedadPronz-Regular.ttf",
+    "ass_name": "Medad Pronz Regular",
+    "weight": 400,
+    "italic": false,
+    "size_scale": 1.23,
+    "latin": true
+   }
+  ]
+ },
+ "momken": {
+  "title": "Momken",
+  "store": "local",
+  "license": "restricted",
+  "note": "",
+  "faces": [
+   {
+    "file": "Momken-Regular.ttf",
+    "ass_name": "Momken Regular",
+    "weight": 400,
+    "italic": false,
+    "size_scale": 1.22,
+    "latin": false
+   }
+  ]
+ },
+ "noto-nastaliq-urdu": {
+  "title": "Noto Nastaliq Urdu",
+  "store": "open",
+  "license": "OFL-1.1",
+  "note": "",
+  "faces": [
+   {
+    "file": "NotoNastaliqUrdu.ttc",
+    "ass_name": "Noto Nastaliq Urdu",
+    "weight": 400,
+    "italic": false,
+    "size_scale": 1.88,
+    "latin": false
+   }
+  ]
+ },
+ "palestine": {
+  "title": "Palestine",
+  "store": "local",
+  "license": "restricted",
+  "note": "",
+  "faces": [
+   {
+    "file": "Palestine-Regular.ttf",
+    "ass_name": "Palestine Regular",
+    "weight": 400,
+    "italic": false,
+    "size_scale": 2.0,
+    "latin": true
+   }
+  ]
+ },
+ "rh-zak": {
+  "title": "RH-Zak",
+  "store": "local",
+  "license": "restricted",
+  "note": "",
+  "faces": [
+   {
+    "file": "RHZak-Thin.otf",
+    "ass_name": "RH-Zak Thin",
+    "weight": 100,
+    "italic": false,
+    "size_scale": 1.61,
+    "latin": true
+   },
+   {
+    "file": "RHZak.otf",
+    "ass_name": "RH-Zak",
+    "weight": 400,
+    "italic": false,
+    "size_scale": 1.59,
+    "latin": true
+   },
+   {
+    "file": "RHZak-Bold.otf",
+    "ass_name": "RH-Zak Bold",
+    "weight": 700,
+    "italic": false,
+    "size_scale": 1.57,
+    "latin": true
+   }
+  ]
+ },
+ "rubik": {
+  "title": "Rubik",
+  "store": "open",
+  "license": "OFL-1.1",
+  "note": "",
+  "faces": [
+   {
+    "file": "Rubik-Light.ttf",
+    "ass_name": "Rubik Light",
+    "weight": 300,
+    "italic": false,
+    "size_scale": 1.33,
+    "latin": true
+   },
+   {
+    "file": "Rubik-Regular.ttf",
+    "ass_name": "Rubik Regular",
+    "weight": 400,
+    "italic": false,
+    "size_scale": 1.33,
+    "latin": true
+   },
+   {
+    "file": "Rubik-Medium.ttf",
+    "ass_name": "Rubik Medium",
+    "weight": 500,
+    "italic": false,
+    "size_scale": 1.33,
+    "latin": true
+   },
+   {
+    "file": "Rubik-SemiBold.ttf",
+    "ass_name": "Rubik SemiBold",
+    "weight": 600,
+    "italic": false,
+    "size_scale": 1.33,
+    "latin": true
+   },
+   {
+    "file": "Rubik-Bold.ttf",
+    "ass_name": "Rubik Bold",
+    "weight": 700,
+    "italic": false,
+    "size_scale": 1.33,
+    "latin": true
+   },
+   {
+    "file": "Rubik-ExtraBold.ttf",
+    "ass_name": "Rubik ExtraBold",
+    "weight": 800,
+    "italic": false,
+    "size_scale": 1.33,
+    "latin": true
+   },
+   {
+    "file": "Rubik-Black.ttf",
+    "ass_name": "Rubik Black",
+    "weight": 900,
+    "italic": false,
+    "size_scale": 1.33,
+    "latin": true
+   },
+   {
+    "file": "Rubik-LightItalic.ttf",
+    "ass_name": "Rubik Light Italic",
+    "weight": 300,
+    "italic": true,
+    "size_scale": 1.33,
+    "latin": true
+   },
+   {
+    "file": "Rubik-Italic.ttf",
+    "ass_name": "Rubik Italic",
+    "weight": 400,
+    "italic": true,
+    "size_scale": 1.33,
+    "latin": true
+   },
+   {
+    "file": "Rubik-MediumItalic.ttf",
+    "ass_name": "Rubik Medium Italic",
+    "weight": 500,
+    "italic": true,
+    "size_scale": 1.33,
+    "latin": true
+   },
+   {
+    "file": "Rubik-SemiBoldItalic.ttf",
+    "ass_name": "Rubik SemiBold Italic",
+    "weight": 600,
+    "italic": true,
+    "size_scale": 1.33,
+    "latin": true
+   },
+   {
+    "file": "Rubik-BoldItalic.ttf",
+    "ass_name": "Rubik Bold Italic",
+    "weight": 700,
+    "italic": true,
+    "size_scale": 1.33,
+    "latin": true
+   },
+   {
+    "file": "Rubik-ExtraBoldItalic.ttf",
+    "ass_name": "Rubik ExtraBold Italic",
+    "weight": 800,
+    "italic": true,
+    "size_scale": 1.33,
+    "latin": true
+   },
+   {
+    "file": "Rubik-BlackItalic.ttf",
+    "ass_name": "Rubik Black Italic",
+    "weight": 900,
+    "italic": true,
+    "size_scale": 1.33,
+    "latin": true
+   }
+  ]
+ },
+ "saudi": {
+  "title": "Saudi",
+  "store": "local",
+  "license": "restricted",
+  "note": "",
+  "faces": [
+   {
+    "file": "Saudi-Regular.ttf",
+    "ass_name": "Saudi",
+    "weight": 400,
+    "italic": false,
+    "size_scale": 1.33,
+    "latin": true
+   },
+   {
+    "file": "Saudi-Bold.ttf",
+    "ass_name": "Saudi Bold",
+    "weight": 700,
+    "italic": false,
+    "size_scale": 1.33,
+    "latin": true
+   }
+  ]
+ },
+ "tajawal": {
+  "title": "Tajawal",
+  "store": "open",
+  "license": "OFL-1.1",
+  "note": "",
+  "faces": [
+   {
+    "file": "Tajawal-ExtraLight.ttf",
+    "ass_name": "Tajawal ExtraLight",
+    "weight": 275,
+    "italic": false,
+    "size_scale": 1.36,
+    "latin": true
+   },
+   {
+    "file": "Tajawal-Light.ttf",
+    "ass_name": "Tajawal Light",
+    "weight": 300,
+    "italic": false,
+    "size_scale": 1.36,
+    "latin": true
+   },
+   {
+    "file": "Tajawal-Regular.ttf",
+    "ass_name": "Tajawal",
+    "weight": 400,
+    "italic": false,
+    "size_scale": 1.41,
+    "latin": true
+   },
+   {
+    "file": "Tajawal-Medium.ttf",
+    "ass_name": "Tajawal-Medium",
+    "weight": 500,
+    "italic": false,
+    "size_scale": 1.41,
+    "latin": true
+   },
+   {
+    "file": "Tajawal-Bold.ttf",
+    "ass_name": "Tajawal-Bold",
+    "weight": 700,
+    "italic": false,
+    "size_scale": 1.49,
+    "latin": true
+   },
+   {
+    "file": "Tajawal-ExtraBold.ttf",
+    "ass_name": "Tajawal ExtraBold",
+    "weight": 800,
+    "italic": false,
+    "size_scale": 1.49,
+    "latin": true
+   },
+   {
+    "file": "Tajawal-Black.ttf",
+    "ass_name": "Tajawal Black",
+    "weight": 900,
+    "italic": false,
+    "size_scale": 1.49,
+    "latin": true
+   }
+  ]
+ },
+ "the-year-of-handicrafts": {
+  "title": "The Year of Handicrafts",
+  "store": "local",
+  "license": "restricted",
+  "note": "",
+  "faces": [
+   {
+    "file": "TheYearofHandicrafts-Regular.otf",
+    "ass_name": "TheYearofHandicrafts-Regular",
+    "weight": 400,
+    "italic": false,
+    "size_scale": 1.35,
+    "latin": false
+   },
+   {
+    "file": "TheYearofHandicrafts-Medium.otf",
+    "ass_name": "TheYearofHandicrafts-Medium",
+    "weight": 500,
+    "italic": false,
+    "size_scale": 1.35,
+    "latin": false
+   },
+   {
+    "file": "TheYearofHandicrafts-SemiBold.otf",
+    "ass_name": "TheYearofHandicrafts-SemiBold",
+    "weight": 600,
+    "italic": false,
+    "size_scale": 1.35,
+    "latin": false
+   },
+   {
+    "file": "TheYearofHandicrafts-Bold.otf",
+    "ass_name": "TheYearofHandicrafts-Bold",
+    "weight": 700,
+    "italic": false,
+    "size_scale": 1.35,
+    "latin": false
+   },
+   {
+    "file": "TheYearofHandicrafts-Black.otf",
+    "ass_name": "TheYearofHandicrafts-Black",
+    "weight": 900,
+    "italic": false,
+    "size_scale": 1.35,
+    "latin": false
+   }
+  ]
+ },
+ "the-year-of-the-camel": {
+  "title": "The Year of The Camel",
+  "store": "local",
+  "license": "restricted",
+  "note": "",
+  "faces": [
+   {
+    "file": "TheYearofTheCamel-Thin.otf",
+    "ass_name": "TheYearofTheCamel-Thin",
+    "weight": 100,
+    "italic": false,
+    "size_scale": 1.19,
+    "latin": true
+   },
+   {
+    "file": "TheYearofTheCamel-ExtraLight.otf",
+    "ass_name": "TheYearofTheCamel-ExtraLight",
+    "weight": 200,
+    "italic": false,
+    "size_scale": 1.17,
+    "latin": true
+   },
+   {
+    "file": "TheYearofTheCamel-Light.otf",
+    "ass_name": "TheYearofTheCamel-Light",
+    "weight": 300,
+    "italic": false,
+    "size_scale": 1.15,
+    "latin": true
+   },
+   {
+    "file": "TheYearofTheCamel-Regular.otf",
+    "ass_name": "TheYearofTheCamel-Regular",
+    "weight": 400,
+    "italic": false,
+    "size_scale": 1.14,
+    "latin": true
+   },
+   {
+    "file": "TheYearofTheCamel-Medium.otf",
+    "ass_name": "TheYearofTheCamel-Medium",
+    "weight": 500,
+    "italic": false,
+    "size_scale": 1.12,
+    "latin": true
+   },
+   {
+    "file": "TheYearofTheCamel-Bold.otf",
+    "ass_name": "TheYearofTheCamel-Bold",
+    "weight": 800,
+    "italic": false,
+    "size_scale": 1.11,
+    "latin": true
+   },
+   {
+    "file": "TheYearofTheCamel-ExtraBold.otf",
+    "ass_name": "TheYearofTheCamel-ExtraBold",
+    "weight": 900,
+    "italic": false,
+    "size_scale": 1.08,
+    "latin": true
+   }
+  ]
+ },
+ "thmanyah-sans": {
+  "title": "Thmanyah Sans",
+  "store": "local",
+  "license": "restricted",
+  "note": "",
+  "faces": [
+   {
+    "file": "thmanyahsans-Light.otf",
+    "ass_name": "thmanyahsans-Light",
+    "weight": 300,
+    "italic": false,
+    "size_scale": 1.11,
+    "latin": true
+   },
+   {
+    "file": "thmanyahsans-Regular.otf",
+    "ass_name": "thmanyahsans-Regular",
+    "weight": 400,
+    "italic": false,
+    "size_scale": 1.1,
+    "latin": true
+   },
+   {
+    "file": "thmanyahsans-Medium.otf",
+    "ass_name": "thmanyahsans-Medium",
+    "weight": 500,
+    "italic": false,
+    "size_scale": 1.09,
+    "latin": true
+   },
+   {
+    "file": "thmanyahsans-Bold.otf",
+    "ass_name": "thmanyahsans-Bold",
+    "weight": 700,
+    "italic": false,
+    "size_scale": 1.09,
+    "latin": true
+   },
+   {
+    "file": "thmanyahsans-Black.otf",
+    "ass_name": "thmanyahsans-Black",
+    "weight": 900,
+    "italic": false,
+    "size_scale": 1.08,
+    "latin": true
+   }
+  ]
+ },
+ "thmanyah-serif-display": {
+  "title": "Thmanyah Serif Display",
+  "store": "local",
+  "license": "restricted",
+  "note": "",
+  "faces": [
+   {
+    "file": "thmanyahserifdisplay-Light.otf",
+    "ass_name": "thmanyahserifdisplay-Light",
+    "weight": 300,
+    "italic": false,
+    "size_scale": 1.11,
+    "latin": true
+   },
+   {
+    "file": "thmanyahserifdisplay-Regular.otf",
+    "ass_name": "thmanyahserifdisplay-Regular",
+    "weight": 400,
+    "italic": false,
+    "size_scale": 1.1,
+    "latin": true
+   },
+   {
+    "file": "thmanyahserifdisplay-Bold.otf",
+    "ass_name": "thmanyahserifdisplay-Bold",
+    "weight": 700,
+    "italic": false,
+    "size_scale": 1.08,
+    "latin": true
+   },
+   {
+    "file": "thmanyahserifdisplay-Black.otf",
+    "ass_name": "thmanyahserifdisplay-Black",
+    "weight": 900,
+    "italic": false,
+    "size_scale": 1.07,
+    "latin": true
+   }
+  ]
+ },
+ "thmanyah-serif-text": {
+  "title": "Thmanyah Serif Text",
+  "store": "local",
+  "license": "restricted",
+  "note": "",
+  "faces": [
+   {
+    "file": "thmanyahseriftext-Medium.otf",
+    "ass_name": "thmanyahseriftext-Medium",
+    "weight": 500,
+    "italic": false,
+    "size_scale": 1.09,
+    "latin": true
+   },
+   {
+    "file": "thmanyahseriftext-Bold.otf",
+    "ass_name": "thmanyahseriftext-Bold",
+    "weight": 700,
+    "italic": false,
+    "size_scale": 1.08,
+    "latin": true
+   },
+   {
+    "file": "thmanyahseriftext-Black.otf",
+    "ass_name": "thmanyahseriftext-Black",
+    "weight": 900,
+    "italic": false,
+    "size_scale": 1.07,
+    "latin": true
+   }
+  ]
+ },
+ "vlax": {
+  "title": "VLAX",
+  "store": "local",
+  "license": "restricted",
+  "note": "",
+  "faces": [
+   {
+    "file": "VLAX.otf",
+    "ass_name": "VLAX",
+    "weight": 400,
+    "italic": false,
+    "size_scale": 1.12,
+    "latin": false
+   },
+   {
+    "file": "VLAXB.otf",
+    "ass_name": "VLAX B",
+    "weight": 400,
+    "italic": false,
+    "size_scale": 1.12,
+    "latin": false
+   },
+   {
+    "file": "VLAXBitalic-Italic.otf",
+    "ass_name": "VLAX B italic Italic",
+    "weight": 400,
+    "italic": true,
+    "size_scale": 1.12,
+    "latin": false
+   },
+   {
+    "file": "VLAXitalic-Italic.otf",
+    "ass_name": "VLAX italic Italic",
+    "weight": 400,
+    "italic": true,
+    "size_scale": 1.12,
+    "latin": false
+   }
+  ]
+ }
+}
