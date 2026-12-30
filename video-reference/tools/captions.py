@@ -9,13 +9,18 @@
 أمثلة:
     python3 tools/captions.py --words w.json --preset bold-pop --out projects/x/captions.ass
     ffmpeg -i in.mp4 -vf "ass=projects/x/captions.ass" -c:a copy outputs/x.mp4
+    python3 tools/captions.py --words w.json --preset bold-pop --font cairo --weight 900 --out projects/x/captions.ass
     python3 tools/captions.py --list
+الخطوط: python3 tools/fonts.py list — مع --font تطبع الأداة أمر ffmpeg مع fontsdir الصحيح (ضروري ليظهر الخط).
 """
 import argparse
 import json
+import os
 import re
 import sys
 from pathlib import Path
+
+import fonts as fontlib
 
 ROOT = Path(__file__).resolve().parent.parent
 PRESETS = ROOT / "styles" / "caption-presets.json"
@@ -150,6 +155,8 @@ def main():
     ap.add_argument("--start", type=float, default=0.0)
     ap.add_argument("--end", type=float)
     ap.add_argument("--preset", default="bold-pop")
+    ap.add_argument("--font", help="اسم خط من المكتبة (tools/fonts.py list)")
+    ap.add_argument("--weight", type=int, help="وزن الخط 100-900 (الافتراضي: الأقرب إلى 700)")
     ap.add_argument("--res", default="1080x1920")
     ap.add_argument("--out", default="captions.ass")
     ap.add_argument("--list", action="store_true", help="عرض الأنماط المتاحة")
@@ -180,10 +187,26 @@ def main():
     if any(ARABIC.search(w["text"]) for w in words) and p.get("uppercase"):
         p = {**p, "uppercase": False}
 
+    # خط المكتبة: من --font، أو من preset فيه "font_slug"
+    slug = a.font or p.get("font_slug")
+    folder = None
+    if slug:
+        fam, face, folder = fontlib.find_face(slug, a.weight or p.get("font_weight"))
+        # bold=False: الوزن محدد باسم الخط نفسه، و Bold يضيف تسميكاً صناعياً فوقه
+        p = {**p, "font": face["ass_name"], "bold": False, "size": round(p["size"] * face["size_scale"])}
+        if fam["note"]:
+            print(f"⚠ {fam['title']}: {fam['note']}")
+        if not face["latin"] and any(re.search("[A-Za-z]", w["text"]) for w in words):
+            print(f"⚠ {fam['title']} لا يحتوي حروفاً إنجليزية — ستظهر بخط بديل")
+    elif a.weight:
+        sys.exit("--weight يحتاج --font")
+
     W, H = map(int, a.res.lower().split("x"))
     Path(a.out).parent.mkdir(parents=True, exist_ok=True)
     Path(a.out).write_text(build(words, p, (W, H)), encoding="utf-8")
-    print(f"✓ {a.out}  ({len(words)} كلمة، preset={a.preset})")
+    print(f"✓ {a.out}  ({len(words)} كلمة، preset={a.preset}{', font=' + p['font'] if slug else ''})")
+    if folder:
+        print(f'ffmpeg -i in.mp4 -vf "ass={a.out}:fontsdir={os.path.relpath(folder)}" -c:a copy out.mp4')
 
 
 if __name__ == "__main__":

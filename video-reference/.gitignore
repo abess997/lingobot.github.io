@@ -10,3 +10,6 @@ outputs/*
 *.mkv
 *.webm
 references/*/frames/
+# خطوط رخصتها لا تسمح بإعادة النشر (المستودع عام)
+fonts/local/
+__pycache__/
